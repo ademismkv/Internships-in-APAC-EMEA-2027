@@ -2,9 +2,9 @@
 
 A community-maintained, auto-aggregated list of **student internships across EMEA & APAC** — software, quant, data/ML, hardware, and product roles for any 2027 season. Covers London, Dublin, Amsterdam, Berlin, Paris, Zurich, Dubai, Tel Aviv and the wider EMEA region, plus Singapore, Hong Kong, Tokyo, Seoul, Shanghai, Bengaluru, SE Asia and Oceania.
 
-**760 active roles** · updated automatically · contribute via [issue](../../issues/new/choose)
+**754 active roles** · updated automatically · contribute via [issue](../../issues/new/choose)
 
-💻 [Software Engineering](#software-engineering) (368) · 📈 [Quantitative Finance](#quantitative-finance) (49) · 🤖 [Data Science, AI & ML](#data-science-ai--ml) (325) · 🔧 [Hardware Engineering](#hardware-engineering) (16) · 📱 [Product Management](#product-management) (2)
+💻 [Software Engineering](#software-engineering) (358) · 📈 [Quantitative Finance](#quantitative-finance) (48) · 🤖 [Data Science, AI & ML](#data-science-ai--ml) (331) · 🔧 [Hardware Engineering](#hardware-engineering) (15) · 📱 [Product Management](#product-management) (2)
 
 > 🆕 posted today · `Nd` = days listed · 🔒 closed roles live in [README-Inactive.md](README-Inactive.md) · 🗂️ can't-auto-scrape employers are in the [Company Directory](DIRECTORY.md)
 
@@ -14,169 +14,163 @@ A community-maintained, auto-aggregated list of **student internships across EME
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | --- | --- |
-| **Trend Micro** | QA Automation & Cloud Deployment Intern - V1SPC | Taipei | [Apply](https://trendmicro.wd3.myworkdayjobs.com/en-US/external/job/Taipei/QA-Automation---Cloud-Deployment-Intern--V1SPC-_R0010543) | 🆕 |
-| **Trend Micro** | QA Automation & Cloud Deployment Intern - V1SPC | Taipei | [Apply](https://trendmicro.wd3.myworkdayjobs.com/en-US/external/job/Taipei/QA-Automation---Cloud-Deployment-Intern--V1SPC-_R0010544) | 🆕 |
-| **PwC** | Human Resources - Data Analytics Internship - May - Aug 27 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/nonpublic_postings/job/Singapore/Human-Resources---Data-Analytics-Internship--May---Aug-27-_779837WD) | 🆕 |
-| **Point72** | Macro Data Analyst Internship | London | [Apply](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | 🆕 |
-| **Motorola Solutions** | Intern Software Developer - React/JS | Warsaw | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Krakow-Poland/Intern-Software-Developer--React-JS-_R70757) | 🆕 |
-| **Motorola Solutions** | Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27 | London | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Glasgow-UK-ZUK118/Software-Delivery---Test-Engineer--Intern-----Intern-Placement-12-Months---Summer-27_R71595) | 🆕 |
-| **KPN** | KPN Portal & Backend Engineering Internship | Amsterdam | [Apply](https://jobs.smartrecruiters.com/KPN/744000166974949-kpn-portal-backend-engineering-internship?oga=true) | 🆕 |
-| **Johnson & Johnson** | Digital Developer Intern | Shanghai | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Shanghai-China/Digital-Developer-Intern_R-115671) | 🆕 |
-| **Signify** | Intern artificial intelligence Hue Quality | Amsterdam | [Apply](https://lighting.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/Intern-artificial-intelligence-Hue-Quality_367125) | 2d |
-| **Roche** | Internship in the field of electrical/software engineering - in Rotkreuz | Zurich | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/rog_conf/job/Rotkreuz/Internship-in-the-field-of-electrical-software-engineering--in-Rotkreuz-_202612-131908) | 2d |
-| **Qualcomm** | FY27 Intern - Software Engineering - Platform Engineering / DevOps - Ramat Gan | Tel Aviv | [Apply](https://careers.qualcomm.com/careers/job/446722646396) | 2d |
-| **PwC** | Consulting - Cloud Cloud - Engineering - Data & Analytics Off Cycle Internship - July to December 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779282WD) | 2d |
-| **Cerved** | Product Data Analyst Intern | Milan | [Apply](https://cerved.wd3.myworkdayjobs.com/en-US/cerved/job/San-Donato-Milanese-Italy/Product-Data-Analyst-Intern_R-0000003697) | 2d |
-| **Amazon** | 2027 Software Dev Engineer Intern - Edinburgh | London, Edinburgh | [Apply](https://www.amazon.jobs/jobs/10626930/apply) | 2d |
-| **Accenture** | Data Engineer Intern | Prague | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Prague/Data-Engineer-Intern_R00329471) | 2d |
-| **GoVenti** | C++ Software Engineer Intern | Singapore | [Apply](https://jobs.ashbyhq.com/GoVenti/a1fc537e-5311-4ca2-bb0d-9538e9bd366f) | 3d |
-| **Accenture** | LLM Engineer Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/LLM-Engineer-Internship-Program--She-He-They-_R00380949) | 3d |
-| **Qualcomm** | FY27 Intern - Firmware Engineering Intern - 5G/6G Modem - Hod HaSharon | Tel Aviv | [Apply](https://careers.qualcomm.com/careers/job/446722609807) | 4d |
-| **Qualcomm** | FY27 Intern - Software Engineering Intern - Ramat Gan | Tel Aviv | [Apply](https://careers.qualcomm.com/careers/job/446722622400) | 4d |
-| **PwC** | Consulting - Data Cloud - Engineering - Data & Analytics Mid Year Internship - May to July 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779265WD) | 4d |
-| **PwC** | Consulting - Data Cloud - Engineering - Data & Analytics Off Cycle Internship - July to December 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779278WD) | 4d |
-| **PwC** | Consulting - Cloud Cloud - Engineering - Data & Analytics Mid Year Internship - May to July 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--Jan---Jun-27-_779281WD) | 4d |
-| **PwC** | Consulting - IoT Cloud - Engineering - Data & Analytics Mid Year Internship - May to July 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779279WD) | 4d |
-| **PwC** | Consulting - IoT Cloud - Engineering - Data & Analytics Off Cycle Internship - July to December 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779280WD) | 4d |
-| **Materialise** | Software Test Engineer - Internship | Kuala Lumpur | [Apply](https://materialise.wd103.myworkdayjobs.com/en-US/materialise_jobs/job/Kuala-Lumpur/Software-Test-Engineer--Internship-_JR104814) | 4d |
-| **Johnson Electric** | Intern - Data Engineer | Hong Kong | [Apply](https://johnsonelectric.wd3.myworkdayjobs.com/en-US/career_je/job/China-Hong-Kong/Intern---Data-Engineer_R00031882) | 4d |
-| **Intel** | Software Solutions Engineering Intern | Beijing | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838) | 4d |
-| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Madrid | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/Spain---Barcelona/Spring-2027-Internship-Program---Software-Engineering-Intern_Job_Req_56891) | 4d |
-| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Madrid | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/Spain---Barcelona/Spring-2027-Internship-Program---Software-Engineering-Intern_Job_Req_56893) | 4d |
-| **Danone** | Data Engineering Intern | Amsterdam | [Apply](https://enapply-danone.icims.com/jobs/35640/data-engineering-intern/job) | 4d |
-| **Damen Shiprepair Harlingen** | Internship: Solution Developer | Amsterdam | [Apply](https://damen.wd3.myworkdayjobs.com/en-US/damen_careers/job/Gorinchem/Internship--Solution-Developer_JR0019384) | 4d |
-| **Ciena** | Software Engineering Internship - Summer 2027 | London, Edinburgh | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) | 4d |
-| **Bosch** | Internship 2027 -PS-GH/ENG5-TH Test & Software Engineer - R&D Engineering Laboratory | Bangkok | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166377818--internship-2027-ps-gh-eng5-th-test-software-engineer-r-d-engineering-laboratory-?oga=true) | 4d |
-| **Bosch** | Internship - SAP Developer - JS - Java - ABAP - Fiori - BTP | Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166370299-internship-sap-developer-js-java-abap-fiori-btp-?oga=true) | 4d |
-| **Asana** | Software Engineer Intern | Warsaw | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) | 4d |
-| **Signify** | Software Development Internship | Sydney | [Apply](https://lighting.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Sydney/Software-Development-Internship_367504) | 5d |
-| **Qualcomm** | FY27 Intern - Software Engineering / Secure Systems - QTEE Internship 2027 - 3 to 6 months - Cork | Dublin | [Apply](https://careers.qualcomm.com/careers/job/446722561204) | 5d |
-| **Javelin Global Commodities** | Summer Intern: Software Engineering | London | [Apply](https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/) | 5d |
-| **CLO Virtual Fashion** | Software Development Engineer - Intern | Bengaluru | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) | 5d |
-| **ABB** | Internship - Marketing Data Analyst - Configurator & Digital Tools | Milan | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Dalmine-Bergamo-Italy/Internship---Marketing-Data-Analyst---Configurator---Digital-Tools_JR00055276) | 5d |
-| **Woven by Toyota** | Software Engineer - Data Search - Internship | London | [Apply](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) | 6d |
-| **Woven by Toyota** | Software Engineer - Robot Platform Software - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa) | 6d |
-| **NVIDIA** | System Software Engineer - RDSS Intern | Taipei | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194) | 6d |
-| **Murex** | INTERNSHIP 2027 - Software Engineer Java | Paris | [Apply](https://murex.wd3.myworkdayjobs.com/en-US/murexcareerpage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103478) | 6d |
-| **Amazon** | Software Development Engineer Intern - 2027 - Shenzhen | Shenzhen | [Apply](https://www.amazon.jobs/jobs/10621716/apply) | 6d |
-| **Amazon** | Software Development Engineer Intern - 2027 - Shanghai | Shanghai | [Apply](https://www.amazon.jobs/jobs/10621714/apply) | 6d |
-| **Razer** | Software Testing Intern - Automation | Singapore | [Apply](https://razer.wd3.myworkdayjobs.com/en-US/careers/job/Singapore/Software-Testing-Intern--Automation-_JR2026008180) | 7d |
-| **LUXASIA** | 2027 Internship - Data Analyst | Manila | [Apply](https://apply.workable.com/luxasia/j/27891C9F24/) | 7d |
-| **Honeywell** | Software & Cloud Engineering Intern | Singapore | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160316) | 7d |
-| **Texas Instruments** | Software Engineering Intern | Tel Aviv | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014494) | 9d |
-| **Sia** | Final year internship - DevOps / Platform Engineer | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200856-final-year-internship-devops-platform-engineer?oga=true) | 9d |
-| **SambaNova Systems** | Cloud Platform Engineer Intern - India | Bengaluru | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | 9d |
-| **Invesco** | Intern - Quantitive Portfolio Management - 6 month FTC - ideally starting March 2027 | Frankfurt, Berlin | [Apply](https://invesco.wd1.myworkdayjobs.com/en-US/ivz/job/Frankfurt-Hesse/Intern--Quantitive-Portfolio-Management--6-month-FTC---ideally-starting-March-2027-_R-15858-2) | 9d |
-| **Huntsman** | Data Analyst Intern | Kuala Lumpur | [Apply](https://huntsman.wd1.myworkdayjobs.com/en-US/huntsman/job/Malaysia---Kuala-Lumpur/Data-Analyst-Intern_J-020538) | 9d |
-| **Accenture** | KMP Developer Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714) | 9d |
-| **Rakuna** | Business/Data Analyst Intern | Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/RAKUNA1/744000164950589-business-data-analyst-intern?oga=true) | 10d |
-| **Invesco** | Intern - Quantitive Portfolio Management - 6 month FTC - ideally starting March 2027 | Frankfurt, Berlin | [Apply](https://invesco.wd1.myworkdayjobs.com/en-US/ivzearlycareers/job/Frankfurt-Hesse/Intern--Quantitive-Portfolio-Management--6-month-FTC---ideally-starting-March-2027-_R-15858-1) | 10d |
-| **Intel** | Software Solutions Eng Intern | Dublin | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) | 10d |
-| **HyLight** | Full-Stack Engineer - Internship | Paris | [Apply](https://app.dover.io/apply/job/14ccd2f8-5a56-491d-a0f3-89146bf5842f/) | 10d |
-| **Hewlett Packard Enterprise** | Telecommunications Software Engineering Intern - 5G/6G Networks | Milan | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977) | 10d |
-| **Fuku** | Data Engineer Intern | Singapore | [Apply](https://apply.workable.com/fuku/j/A10008A52F/) | 10d |
-| **Fortrea** | Cloud & Hosting Engineering Intern | Warsaw | [Apply](https://fortrea.wd1.myworkdayjobs.com/en-US/fortrea/job/Warsaw/Cloud---Hosting-Engineering-Intern_267259-1) | 10d |
-| **DXC Technology** | ServiceNow Developer Intern | Singapore | [Apply](https://dxctechnology.wd1.myworkdayjobs.com/en-US/dxcjobs/job/SGP---SINGAPORE/ServiceNow-Developer-Intern_51594416) | 10d |
-| **Amazon** | Data Engineer Intern | Tel Aviv | [Apply](https://www.amazon.jobs/jobs/10619929/apply) | 10d |
-| **Graphcore** | Cloud Software Engineering Intern | Warsaw | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) | 11d |
-| **Graphcore** | Cloud Software Engineering Intern | Warsaw | [Apply](https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8959824002) | 11d |
-| **Bio-Techne** | Software Engineering Intern | Zurich | [Apply](https://biotechne.wd5.myworkdayjobs.com/en-US/biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294) | 11d |
-| **Wayground** | Software Engineer - Intern | Bengaluru | [Apply](https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18) | 13d |
-| **Richpanel** | Full Stack Developer Intern | Bengaluru | [Apply](https://apply.workable.com/richpanel-1/j/A77CD637AC/) | 13d |
-| **Qualcomm** | FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027 - Linköping - Sweden | Stockholm | [Apply](https://careers.qualcomm.com/careers/job/446722444291) | 13d |
-| **PwC** | Operations and Change Management - Data Analyst Off-Cycle Internship - Jul - Dec 27 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore---Marina-One/Operations-and-Change-Management---Data-Analyst-Off-Cycle-Internship--Jul---Dec-27-_777376WD) | 13d |
-| **Engelhart** | Application Support Intern - software engineering sandwich placement year | London | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8429192) | 13d |
-| **Accenture** | Software Engineer - C++ Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1) | 13d |
-| **ASML** | Software Testing Intern | Shenzhen | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Shenzhen-China/Software-Testing-Intern_J-00358790) | 13d |
-| **ASML** | Computer Science - Artificial intelligence internship: Change management | Amsterdam | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Veldhoven-Netherlands/Computer-Science---Artificial-intelligence-internship--Change-management_J-00357706) | 13d |
-| **SAS** | Cloud Architecture Intern - CareerStart Internship Program 2027 | London | [Apply](https://global-sas.icims.com/jobs/43368/cloud-architecture-intern-%7c-careerstart-internship-program-2027/job) | 14d |
-| **NVIDIA** | Software Engineer Intern - Test Infrastructure | Berlin | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) | 14d |
-| **Endava** | Software Developer Intern - C++ | Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/Endava/744000164255094-software-developer-intern-c-?oga=true) | 14d |
-| **Voodoo** | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | [Apply](https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157) | 16d |
-| **Visa** | Software Engineer Intern | London, Cambridge | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_talent_portal/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-3) | 16d |
-| **Texas Instruments** | Software Engineering Intern - Infrastructure and Test | Oslo | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014490) | 16d |
-| **Accenture** | Python Developer Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Python-Developer-Internship-Program--She-He-They-_R00360653) | 16d |
-| **PQShield** | Internship - Software Engineer - Placement Year 2027 | London | [Apply](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | 17d |
-| **Microsoft** | Software Engineer: Internship Opportunities - Ignite Program for People with Disabilities | Cairo | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557073162) | 17d |
-| **Amazon** | 2027 Software Dev Engineer Internship - AWS EC2 | Berlin | [Apply](https://www.amazon.jobs/jobs/10615428/apply) | 17d |
-| **Accenture** | Software Engineering PM Intern | Budapest | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Budapest-Millennium-Gardens/Software-Engineering-PM-Intern_R00375267) | 17d |
-| **rubrik** | Software Engineer - UI - Winter Intern | Bengaluru | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | 18d |
-| **TikTok** | Backend Software Engineer - Intern - TikTok Privacy and Security - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7711598958485408053) | 18d |
-| **NVIDIA** | Developer Technology Intern - Video | Berlin | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) | 18d |
-| **Intel** | System Software Engineering Intern | Warsaw | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0289489) | 18d |
-| **Globalization Partners** | Software Engineering Intern - 6-Month Placement: January - June 2027 | Dublin | [Apply](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) | 18d |
-| **GeoComply** | Data Analyst Intern | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22) | 18d |
-| **Formlabs** | Software Engineer Intern - Full stack | Budapest | [Apply](https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639) | 18d |
-| **Cadence** | Software Engineering Intern -API Pseudo-Emulator | Paris | [Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/CESSON-SEVIGNE-01/Software-Engineering-Intern--API-Pseudo-Emulator_R57169) | 18d |
-| **ABB** | Internship mobile robotics software development | Berlin | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Gilching-Bavaria-Germany/Internship-mobile-robotics-software-development_JR00054304) | 18d |
-| **Visa** | Software Engineer Intern | Stockholm | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/SE---Stockholm-Sweden/Software-Engineer-Intern_REF090703W) | 20d |
-| **Silicon Labs** | Software Engineering Internship - Stage Ingénieur | Paris | [Apply](https://silabs.wd1.myworkdayjobs.com/en-US/internships/job/Rennes/Software-Engineering-Internship--Stage-Ingnieur_21187) | 20d |
-| **Silicon Labs** | Software Engineering Internship - Stage Ingénieur | Paris | [Apply](https://silabs.wd1.myworkdayjobs.com/en-US/siliconlabscareers/job/Rennes/Software-Engineering-Internship--Stage-Ingnieur_21187-1) | 20d |
-| **Morningstar** | Data Analyst Intern - French speaker | Madrid | [Apply](https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Madrid/Data-Analyst-Intern---French-speaker_REQ-059247) | 20d |
-| **Manulife** | Full Stack Engineer Intern | Manila | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/mfcjh_jobs/job/Makati-City/Full-Stack-Engineer-Intern_JR26111273-1) | 20d |
-| **Jabil** | IT Intern - Computer Science/Software | Kuala Lumpur | [Apply](https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/Penang/IT-Intern---Computer-Science-Software_J2473400) | 20d |
-| **Intel** | System Software Engineering Intern | Warsaw | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0289477) | 20d |
-| **GeoComply** | Android Security Engineer Intern | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/247051e6-340d-475e-bf45-a710f339dcf4) | 20d |
-| **G-Research** | Infrastructure Software Engineering Internship | London | [Apply](https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883) | 20d |
-| **Fuku** | Data Engineer Intern | Singapore | [Apply](https://apply.workable.com/fuku/j/28DE9E9A21/) | 20d |
-| **Fuku** | Data Engineer Intern | Singapore | [Apply](https://apply.workable.com/fuku/j/B984EF5E56/) | 20d |
-| **Certara** | Junior Software Engineer- Student Intern | London | [Apply](https://emeacareers-certara.icims.com/jobs/2608/job) | 20d |
-| **Cadence** | Intern Software Engineer - Summer 2027 - Three Month Duration | London, Edinburgh | [Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57246) | 20d |
-| **Amazon** | Software Development Engineer Intern - 2027 - Beijing | Beijing | [Apply](https://www.amazon.jobs/jobs/10612415/apply) | 20d |
-| **NVIDIA** | GPU Firmware Intern - 2027 | Taipei | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959) | 22d |
-| **Motorola Solutions** | Firmware Engineer Intern | Ho Chi Minh City | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Ho-Chi-Minh-Vietnam/Firmware-Engineer-Intern_R71016) | 22d |
-| **Micron Technology** | Intern - Firmware and Product Test Engineer | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117289) | 22d |
-| **Hitachi** | Software Engineer Intern - Simulation & Validator Systems | Singapore | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Simulation---Validator-Systems-_R0151696) | 22d |
-| **Axon** | 2027 London Software Engineering Internship | London | [Apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003) | 22d |
-| **Arago** | Software Engineer Intern | Paris | [Apply](https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2) | 22d |
-| **Apple** | Software Engineering Intern - App Intelligence Experience | London, Cambridge | [Apply](https://jobs.apple.com/en-us/details/200696199-1251) | 22d |
-| **Accenture** | Software Testing Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931) | 22d |
-| **Western Digital** | Intern - Data Analytics | Manila | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162620199-intern-data-analytics?oga=true) | 24d |
-| **Razer** | Manual Software Testing Intern | Singapore | [Apply](https://razer.wd3.myworkdayjobs.com/en-US/careers/job/Singapore/Manual-Software-Testing-Intern_JR2026008108) | 24d |
-| **Micron Technology** | Intern - Firmware and Product Test Engineer | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117288) | 24d |
-| **Michelin** | Thailand Internship : Data Analyst - 4-6 months | Bangkok | [Apply](https://michelinhr.wd3.myworkdayjobs.com/en-US/michelin/job/Bangkok-MSG-Headquarters/Internship---Data-analyst_R-2022034762) | 24d |
-| **GeoComply** | iOS Engineer Intern | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/1b81c7c7-6cb1-458c-8f58-06b5f3cc7f46) | 24d |
-| **GeoComply** | Software Engineer Intern - Infrastructure & Platform | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/4e25633d-46b5-4d0b-982a-49d75de27e3d) | 24d |
-| **Cadence** | Intern Software Engineer - Summer 2027 - Three Month Duration | London, Edinburgh | [Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57171-1) | 24d |
-| **Cadence** | Intern Software Engineer - Summer 2027 - Three Month Duration | London, Edinburgh | [Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170) | 24d |
-| **AEM** | Software Development Intern - Diver-Office/Field Product Update | Amsterdam | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679416) | 24d |
-| **AEM** | Software Development Intern - Smart Field Planning & Routing Tool | Amsterdam | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679446) | 24d |
-| **Marvell** | Software Engineer Intern | Taipei | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Taipei/Software-Engineer-Intern_2604450) | 25d |
-| **Marvell** | Intern - Firmware Engineer | Taipei | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Taipei/Intern--Firmware-Engineer_2604259) | 25d |
-| **Apple** | Software Engineering Intern - File Previewing & Editing - Quick Look and Preview | Paris | [Apply](https://jobs.apple.com/en-us/details/200695428-2911) | 25d |
-| **xAGI Labs** | SDE Intern | Bengaluru | [Apply](https://app.dover.io/apply/job/65e62f56-3224-48cb-bd2a-8b4a1a2a3a7b/) | 26d |
-| **Titan OS** | Backend Developer Intern | Barcelona, Madrid | [Apply](https://apply.workable.com/titanos/j/5B811BC278/) | 26d |
-| **Sanovio** | Software Engineering Intern - Full-Stack | Munich, Berlin | [Apply](https://jobs.ashbyhq.com/sanovio/65238ab9-20a4-4942-bafa-137068782138) | 26d |
-| **SQLI** | DevOps & Cloud Engineering Internship | Brussels | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160901719-devops-cloud-engineering-internship?oga=true) | 26d |
-| **SQLI** | Software Testing & QA Internship | Brussels | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160904189-software-testing-qa-internship?oga=true) | 26d |
-| **PayPal** | Software Engineer Intern - Backend | Singapore | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) | 26d |
-| **PayPal** | Full Stack Software Engineer Intern | Singapore | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930) | 26d |
-| **Musixmatch** | Frontend Intern | Milan | [Apply](https://jobs.lever.co/musixmatch/0f23c905-8595-4a2e-b33a-d79723b4b753) | 26d |
-| **Imitation Machines** | Intern: Robotics Software Engineer — 🔒 Filled · Accepting expressions of interest | Sydney | [Apply](https://app.dover.io/apply/job/c260e053-6f1e-4066-ba0c-9c0a7ec83fd0/) | 26d |
-| **Imitation Machines** | Internship in Robot Learning / Imitation Learning / Robotics Software - unpaid | Sydney | [Apply](https://app.dover.io/apply/job/2452e130-684b-43f1-a04e-287f17ea0dca/) | 26d |
-| **Fifty-Five** | Data Analyst Consultant Intern - H/F | Paris | [Apply](https://apply.workable.com/fifty-five/j/D8F4443694/) | 26d |
-| **Danone** | INTERNSHIP - GLOBAL MARKETING CONTENT DEVELOPER - Paris - March 2027 - H/F | Paris | [Apply](https://enapply-danone.icims.com/jobs/29157/internship---global-marketing-content-developer---paris---march-2027---%28h-f%29/job) | 26d |
-| **Danone** | INTERNSHIP - Quality & Food Safety Data Analytics & Digitalization - February 2027 - W/M | Paris | [Apply](https://enapply-danone.icims.com/jobs/29864/internship---quality-%26-food-safety-data-analytics-%26-digitalization---february-2027---%28w-m%29/job) | 26d |
-| **Cerved** | Financial Data Analyst Intern | Milan | [Apply](https://cerved.wd3.myworkdayjobs.com/en-US/cerved/job/Mangone-Italy/Financial-Data-Analyst-Intern_R-0000003669) | 26d |
-| **Ainyx** | Developer Advocacy/Relations Intern | Bengaluru | [Apply](https://app.dover.io/apply/job/fa1b6d3e-7199-49eb-96d7-8415f8128e54/) | 26d |
-| **Ainyx** | Frontend Engineering Intern - React | Bengaluru | [Apply](https://app.dover.io/apply/job/cfa6913f-7ee2-466f-8097-1e8c7afd5942/) | 26d |
-| **Ainyx** | Software Engineering Intern - Backend | Bengaluru | [Apply](https://app.dover.io/apply/job/77bfe84c-1c21-4116-b599-abc383009898/) | 26d |
-| **AVEVA** | Software Developer Intern - UK | London, Cambridge | [Apply](https://aveva.wd3.myworkdayjobs.com/en-US/aveva_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082) | 26d |
-| **AVEVA** | Software Developer Intern - UK | London, Cambridge | [Apply](https://aveva.wd3.myworkdayjobs.com/en-US/aveva_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084) | 26d |
-| **Visa** | Software Engineer Intern | Warsaw | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2) | 27d |
-| **Visa** | Software Engineer Intern | Warsaw | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-1) | 27d |
-| **T-Fashion** | Software Development Intern - Web/Front End | Istanbul | [Apply](https://app.dover.io/apply/job/76c00fb1-fd11-4467-b23f-785945d59fd8/) | 27d |
-| **T-Fashion** | Software Development Intern - Web/Back End | Istanbul | [Apply](https://app.dover.io/apply/job/60269206-87b3-468b-985c-8036103afffa/) | 27d |
-| **QCP Group** | Intern - Software QA Engineer - Jan - Jun 2027 | Singapore | [Apply](https://apply.workable.com/qcp-group/j/35303820C3/) | 27d |
-| **NVIDIA** | Software Engineering Intern - NCCL - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--NCCL---2027_JR2029488) | 27d |
-| **NVIDIA** | Software Engineering Intern - Neural Reconstruction and Rendering - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--Neural-Reconstruction-and-Rendering---2027_JR2029925) | 27d |
-| **Lesaffre** | Data Analyst Internship - M/F - 6 Months | Paris | [Apply](https://jobs.smartrecruiters.com/Lesaffre/744000146177729-data-analyst-internship-m-f-6-months?oga=true) | 27d |
-| **Google** | Software Engineering Intern - Summer 2027 | Shanghai | [Apply](https://www.google.com/about/careers/applications/jobs/results/95046224276529862) | 27d |
-| **Criteo** | Software Engineer Intern - Backend or Fullstack | Paris | [Apply](https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Grenoble/Software-Engineer-Intern---Backend-or-Fullstack_r13375) | 27d |
-| **Criteo** | Software Engineer Intern - Front-End or Fullstack | Paris | [Apply](https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Software-Engineer-Intern---Front-End-or-Fullstack_r16311) | 27d |
-| **Bentley Systems** | Software Quality Analyst - Intern | Istanbul | [Apply](https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Turkiye-Ankara-Office/Software-Quality-Analyst--Intern_R62) | 27d |
-| **Bear Robotics** | 인재풀 Software Engineer Intern | Seoul | [Apply](https://bear-robotics.breezy.hr/p/08475cfe4fd7-injaepul-software-engineer-intern) | 27d |
-| **Analog Devices** | Software Quality Assurance - SQA Intern | Madrid | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Spain-Valencia-Cortes-Valencianas/Software-Quality-Assurance--SQA--Intern_R267320) | 27d |
+| **eBay** | Intern SWE - Cloud DB & Storage | Dublin | [Apply](https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Dublin/Intern-SWE--Cloud-DB---Storage_R0077961) | 🆕 |
+| **Rockwell Automation** | Software Engineering Intern | Singapore | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Singapore-Singapore/Software-Engineering-Intern_R26-6296) | 🆕 |
+| **Roche** | Internship in Software Engineering - in Basel for 9-12 months | Zurich | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Software-Engineering-Intern---12-Months_202612-131429) | 🆕 |
+| **NVIDIA** | Software Engineering Intern - Cosmos Engineering - 2027 | Hanoi, Ho Chi Minh City | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549) | 🆕 |
+| **Morningstar** | Data Analyst Intern - German speaker | Madrid | [Apply](https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Madrid/Data-Analyst-Intern---German-speaker_REQ-059467) | 🆕 |
+| **Intel** | Software Engineering Intern | Warsaw | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982) | 🆕 |
+| **Equativ** | Data Analyst Intern - 6 months - Internship only | Paris | [Apply](https://jobs.lever.co/equativ/679fec51-4309-4e92-85d2-d5288e3191a6) | 🆕 |
+| **Trend Micro** | QA Automation & Cloud Deployment Intern - V1SPC | Taipei | [Apply](https://trendmicro.wd3.myworkdayjobs.com/en-US/external/job/Taipei/QA-Automation---Cloud-Deployment-Intern--V1SPC-_R0010543) | 1d |
+| **Trend Micro** | QA Automation & Cloud Deployment Intern - V1SPC | Taipei | [Apply](https://trendmicro.wd3.myworkdayjobs.com/en-US/external/job/Taipei/QA-Automation---Cloud-Deployment-Intern--V1SPC-_R0010544) | 1d |
+| **PwC** | Human Resources - Data Analytics Internship - May - Aug 27 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/nonpublic_postings/job/Singapore/Human-Resources---Data-Analytics-Internship--May---Aug-27-_779837WD) | 1d |
+| **Point72** | Macro Data Analyst Internship | London | [Apply](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | 1d |
+| **Motorola Solutions** | Intern Software Developer - React/JS | Warsaw | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Krakow-Poland/Intern-Software-Developer--React-JS-_R70757) | 1d |
+| **Motorola Solutions** | Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27 | London | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Glasgow-UK-ZUK118/Software-Delivery---Test-Engineer--Intern-----Intern-Placement-12-Months---Summer-27_R71595) | 1d |
+| **KPN** | KPN Portal & Backend Engineering Internship | Amsterdam | [Apply](https://jobs.smartrecruiters.com/KPN/744000166974949-kpn-portal-backend-engineering-internship?oga=true) | 1d |
+| **Johnson & Johnson** | Digital Developer Intern | Shanghai | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Shanghai-China/Digital-Developer-Intern_R-115671) | 1d |
+| **Signify** | Intern artificial intelligence Hue Quality | Amsterdam | [Apply](https://lighting.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/Intern-artificial-intelligence-Hue-Quality_367125) | 3d |
+| **Roche** | Internship in the field of electrical/software engineering - in Rotkreuz | Zurich | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/rog_conf/job/Rotkreuz/Internship-in-the-field-of-electrical-software-engineering--in-Rotkreuz-_202612-131908) | 3d |
+| **PwC** | Consulting - Cloud Cloud - Engineering - Data & Analytics Off Cycle Internship - July to December 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779282WD) | 3d |
+| **Cerved** | Product Data Analyst Intern | Milan | [Apply](https://cerved.wd3.myworkdayjobs.com/en-US/cerved/job/San-Donato-Milanese-Italy/Product-Data-Analyst-Intern_R-0000003697) | 3d |
+| **Amazon** | 2027 Software Dev Engineer Intern - Edinburgh | London, Edinburgh | [Apply](https://www.amazon.jobs/jobs/10626930/apply) | 3d |
+| **Accenture** | Data Engineer Intern | Prague | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Prague/Data-Engineer-Intern_R00329471) | 3d |
+| **GoVenti** | C++ Software Engineer Intern | Singapore | [Apply](https://jobs.ashbyhq.com/GoVenti/a1fc537e-5311-4ca2-bb0d-9538e9bd366f) | 4d |
+| **Accenture** | LLM Engineer Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/LLM-Engineer-Internship-Program--She-He-They-_R00380949) | 4d |
+| **Qualcomm** | FY27 Intern - Software Engineering Intern - Ramat Gan | Tel Aviv | [Apply](https://careers.qualcomm.com/careers/job/446722622400) | 5d |
+| **PwC** | Consulting - Data Cloud - Engineering - Data & Analytics Mid Year Internship - May to July 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779265WD) | 5d |
+| **PwC** | Consulting - Data Cloud - Engineering - Data & Analytics Off Cycle Internship - July to December 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779278WD) | 5d |
+| **PwC** | Consulting - Cloud Cloud - Engineering - Data & Analytics Mid Year Internship - May to July 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--Jan---Jun-27-_779281WD) | 5d |
+| **PwC** | Consulting - IoT Cloud - Engineering - Data & Analytics Mid Year Internship - May to July 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779279WD) | 5d |
+| **PwC** | Consulting - IoT Cloud - Engineering - Data & Analytics Off Cycle Internship - July to December 2027 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779280WD) | 5d |
+| **Materialise** | Software Test Engineer - Internship | Kuala Lumpur | [Apply](https://materialise.wd103.myworkdayjobs.com/en-US/materialise_jobs/job/Kuala-Lumpur/Software-Test-Engineer--Internship-_JR104814) | 5d |
+| **Intel** | Software Solutions Engineering Intern | Beijing | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838) | 5d |
+| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Madrid | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/Spain---Barcelona/Spring-2027-Internship-Program---Software-Engineering-Intern_Job_Req_56891) | 5d |
+| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Madrid | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/Spain---Barcelona/Spring-2027-Internship-Program---Software-Engineering-Intern_Job_Req_56893) | 5d |
+| **Danone** | Data Engineering Intern | Amsterdam | [Apply](https://enapply-danone.icims.com/jobs/35640/data-engineering-intern/job) | 5d |
+| **Damen Shiprepair Harlingen** | Internship: Solution Developer | Amsterdam | [Apply](https://damen.wd3.myworkdayjobs.com/en-US/damen_careers/job/Gorinchem/Internship--Solution-Developer_JR0019384) | 5d |
+| **Ciena** | Software Engineering Internship - Summer 2027 | London, Edinburgh | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) | 5d |
+| **Bosch** | Internship 2027 -PS-GH/ENG5-TH Test & Software Engineer - R&D Engineering Laboratory | Bangkok | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166377818--internship-2027-ps-gh-eng5-th-test-software-engineer-r-d-engineering-laboratory-?oga=true) | 5d |
+| **Asana** | Software Engineer Intern | Warsaw | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) | 5d |
+| **Qualcomm** | FY27 Intern - Software Engineering / Secure Systems - QTEE Internship 2027 - 3 to 6 months - Cork | Dublin | [Apply](https://careers.qualcomm.com/careers/job/446722561204) | 6d |
+| **Javelin Global Commodities** | Summer Intern: Software Engineering | London | [Apply](https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/) | 6d |
+| **CLO Virtual Fashion** | Software Development Engineer - Intern | Bengaluru | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) | 6d |
+| **ABB** | Internship - Marketing Data Analyst - Configurator & Digital Tools | Milan | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Dalmine-Bergamo-Italy/Internship---Marketing-Data-Analyst---Configurator---Digital-Tools_JR00055276) | 6d |
+| **Woven by Toyota** | Software Engineer - Data Search - Internship | London | [Apply](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) | 7d |
+| **Woven by Toyota** | Software Engineer - Robot Platform Software - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa) | 7d |
+| **NVIDIA** | System Software Engineer - RDSS Intern | Taipei | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194) | 7d |
+| **Murex** | INTERNSHIP 2027 - Software Engineer Java | Paris | [Apply](https://murex.wd3.myworkdayjobs.com/en-US/murexcareerpage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103478) | 7d |
+| **Amazon** | Software Development Engineer Intern - 2027 - Shenzhen | Shenzhen | [Apply](https://www.amazon.jobs/jobs/10621716/apply) | 7d |
+| **Amazon** | Software Development Engineer Intern - 2027 - Shanghai | Shanghai | [Apply](https://www.amazon.jobs/jobs/10621714/apply) | 7d |
+| **Razer** | Software Testing Intern - Automation | Singapore | [Apply](https://razer.wd3.myworkdayjobs.com/en-US/careers/job/Singapore/Software-Testing-Intern--Automation-_JR2026008180) | 8d |
+| **LUXASIA** | 2027 Internship - Data Analyst | Manila | [Apply](https://apply.workable.com/luxasia/j/27891C9F24/) | 8d |
+| **Texas Instruments** | Software Engineering Intern | Tel Aviv | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014494) | 10d |
+| **Sia** | Final year internship - DevOps / Platform Engineer | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200856-final-year-internship-devops-platform-engineer?oga=true) | 10d |
+| **SambaNova Systems** | Cloud Platform Engineer Intern - India | Bengaluru | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | 10d |
+| **Huntsman** | Data Analyst Intern | Kuala Lumpur | [Apply](https://huntsman.wd1.myworkdayjobs.com/en-US/huntsman/job/Malaysia---Kuala-Lumpur/Data-Analyst-Intern_J-020538) | 10d |
+| **Accenture** | KMP Developer Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714) | 10d |
+| **Rakuna** | Business/Data Analyst Intern | Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/RAKUNA1/744000164950589-business-data-analyst-intern?oga=true) | 11d |
+| **Intel** | Software Solutions Eng Intern | Dublin | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) | 11d |
+| **HyLight** | Full-Stack Engineer - Internship | Paris | [Apply](https://app.dover.io/apply/job/14ccd2f8-5a56-491d-a0f3-89146bf5842f/) | 11d |
+| **Hewlett Packard Enterprise** | Telecommunications Software Engineering Intern - 5G/6G Networks | Milan | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977) | 11d |
+| **Fuku** | Data Engineer Intern | Singapore | [Apply](https://apply.workable.com/fuku/j/A10008A52F/) | 11d |
+| **Fortrea** | Cloud & Hosting Engineering Intern | Warsaw | [Apply](https://fortrea.wd1.myworkdayjobs.com/en-US/fortrea/job/Warsaw/Cloud---Hosting-Engineering-Intern_267259-1) | 11d |
+| **DXC Technology** | ServiceNow Developer Intern | Singapore | [Apply](https://dxctechnology.wd1.myworkdayjobs.com/en-US/dxcjobs/job/SGP---SINGAPORE/ServiceNow-Developer-Intern_51594416) | 11d |
+| **Amazon** | Data Engineer Intern | Tel Aviv | [Apply](https://www.amazon.jobs/jobs/10619929/apply) | 11d |
+| **Graphcore** | Cloud Software Engineering Intern | Warsaw | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) | 12d |
+| **Graphcore** | Cloud Software Engineering Intern | Warsaw | [Apply](https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8959824002) | 12d |
+| **Bio-Techne** | Software Engineering Intern | Zurich | [Apply](https://biotechne.wd5.myworkdayjobs.com/en-US/biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294) | 12d |
+| **Wayground** | Software Engineer - Intern | Bengaluru | [Apply](https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18) | 14d |
+| **Richpanel** | Full Stack Developer Intern | Bengaluru | [Apply](https://apply.workable.com/richpanel-1/j/A77CD637AC/) | 14d |
+| **Qualcomm** | FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027 - Linköping - Sweden | Stockholm | [Apply](https://careers.qualcomm.com/careers/job/446722444291) | 14d |
+| **PwC** | Operations and Change Management - Data Analyst Off-Cycle Internship - Jul - Dec 27 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore---Marina-One/Operations-and-Change-Management---Data-Analyst-Off-Cycle-Internship--Jul---Dec-27-_777376WD) | 14d |
+| **Engelhart** | Application Support Intern - software engineering sandwich placement year | London | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8429192) | 14d |
+| **Accenture** | Software Engineer - C++ Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1) | 14d |
+| **ASML** | Computer Science - Artificial intelligence internship: Change management | Amsterdam | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Veldhoven-Netherlands/Computer-Science---Artificial-intelligence-internship--Change-management_J-00357706) | 14d |
+| **SAS** | Cloud Architecture Intern - CareerStart Internship Program 2027 | London | [Apply](https://global-sas.icims.com/jobs/43368/cloud-architecture-intern-%7c-careerstart-internship-program-2027/job) | 15d |
+| **NVIDIA** | Software Engineer Intern - Test Infrastructure | Berlin | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) | 15d |
+| **Endava** | Software Developer Intern - C++ | Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/Endava/744000164255094-software-developer-intern-c-?oga=true) | 15d |
+| **Voodoo** | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | [Apply](https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157) | 17d |
+| **Visa** | Software Engineer Intern | London, Cambridge | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_talent_portal/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-3) | 17d |
+| **Texas Instruments** | Software Engineering Intern - Infrastructure and Test | Oslo | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014490) | 17d |
+| **Accenture** | Python Developer Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Python-Developer-Internship-Program--She-He-They-_R00360653) | 17d |
+| **PQShield** | Internship - Software Engineer - Placement Year 2027 | London | [Apply](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | 18d |
+| **Amazon** | 2027 Software Dev Engineer Internship - AWS EC2 | Berlin | [Apply](https://www.amazon.jobs/jobs/10615428/apply) | 18d |
+| **Accenture** | Software Engineering PM Intern | Budapest | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Budapest-Millennium-Gardens/Software-Engineering-PM-Intern_R00375267) | 18d |
+| **rubrik** | Software Engineer - UI - Winter Intern | Bengaluru | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | 19d |
+| **TikTok** | Backend Software Engineer - Intern - TikTok Privacy and Security - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7711598958485408053) | 19d |
+| **NVIDIA** | Developer Technology Intern - Video | Berlin | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) | 19d |
+| **Globalization Partners** | Software Engineering Intern - 6-Month Placement: January - June 2027 | Dublin | [Apply](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) | 19d |
+| **GeoComply** | Data Analyst Intern | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22) | 19d |
+| **Formlabs** | Software Engineer Intern - Full stack | Budapest | [Apply](https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639) | 19d |
+| **Cadence** | Software Engineering Intern -API Pseudo-Emulator | Paris | [Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/CESSON-SEVIGNE-01/Software-Engineering-Intern--API-Pseudo-Emulator_R57169) | 19d |
+| **Visa** | Software Engineer Intern | Stockholm | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/SE---Stockholm-Sweden/Software-Engineer-Intern_REF090703W) | 21d |
+| **Silicon Labs** | Software Engineering Internship - Stage Ingénieur | Paris | [Apply](https://silabs.wd1.myworkdayjobs.com/en-US/internships/job/Rennes/Software-Engineering-Internship--Stage-Ingnieur_21187) | 21d |
+| **Silicon Labs** | Software Engineering Internship - Stage Ingénieur | Paris | [Apply](https://silabs.wd1.myworkdayjobs.com/en-US/siliconlabscareers/job/Rennes/Software-Engineering-Internship--Stage-Ingnieur_21187-1) | 21d |
+| **Morningstar** | Data Analyst Intern - French speaker | Madrid | [Apply](https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Madrid/Data-Analyst-Intern---French-speaker_REQ-059247) | 21d |
+| **Manulife** | Full Stack Engineer Intern | Manila | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/mfcjh_jobs/job/Makati-City/Full-Stack-Engineer-Intern_JR26111273-1) | 21d |
+| **Jabil** | IT Intern - Computer Science/Software | Kuala Lumpur | [Apply](https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/Penang/IT-Intern---Computer-Science-Software_J2473400) | 21d |
+| **Intel** | System Software Engineering Intern | Warsaw | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0289477) | 21d |
+| **GeoComply** | Android Security Engineer Intern | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/247051e6-340d-475e-bf45-a710f339dcf4) | 21d |
+| **G-Research** | Infrastructure Software Engineering Internship | London | [Apply](https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883) | 21d |
+| **Fuku** | Data Engineer Intern | Singapore | [Apply](https://apply.workable.com/fuku/j/28DE9E9A21/) | 21d |
+| **Fuku** | Data Engineer Intern | Singapore | [Apply](https://apply.workable.com/fuku/j/B984EF5E56/) | 21d |
+| **Certara** | Junior Software Engineer- Student Intern | London | [Apply](https://emeacareers-certara.icims.com/jobs/2608/job) | 21d |
+| **Cadence** | Intern Software Engineer - Summer 2027 - Three Month Duration | London, Edinburgh | [Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57246) | 21d |
+| **Amazon** | Software Development Engineer Intern - 2027 - Beijing | Beijing | [Apply](https://www.amazon.jobs/jobs/10612415/apply) | 21d |
+| **NVIDIA** | GPU Firmware Intern - 2027 | Taipei | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959) | 23d |
+| **Motorola Solutions** | Firmware Engineer Intern | Ho Chi Minh City | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Ho-Chi-Minh-Vietnam/Firmware-Engineer-Intern_R71016) | 23d |
+| **Micron Technology** | Intern - Firmware and Product Test Engineer | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117289) | 23d |
+| **Hitachi** | Software Engineer Intern - Simulation & Validator Systems | Singapore | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Simulation---Validator-Systems-_R0151696) | 23d |
+| **Axon** | 2027 London Software Engineering Internship | London | [Apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003) | 23d |
+| **Arago** | Software Engineer Intern | Paris | [Apply](https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2) | 23d |
+| **Apple** | Software Engineering Intern - App Intelligence Experience | London, Cambridge | [Apply](https://jobs.apple.com/en-us/details/200696199-1251) | 23d |
+| **Accenture** | Software Testing Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931) | 23d |
+| **Western Digital** | Intern - Data Analytics | Manila | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162620199-intern-data-analytics?oga=true) | 25d |
+| **Razer** | Manual Software Testing Intern | Singapore | [Apply](https://razer.wd3.myworkdayjobs.com/en-US/careers/job/Singapore/Manual-Software-Testing-Intern_JR2026008108) | 25d |
+| **Micron Technology** | Intern - Firmware and Product Test Engineer | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117288) | 25d |
+| **Michelin** | Thailand Internship : Data Analyst - 4-6 months | Bangkok | [Apply](https://michelinhr.wd3.myworkdayjobs.com/en-US/michelin/job/Bangkok-MSG-Headquarters/Internship---Data-analyst_R-2022034762) | 25d |
+| **GeoComply** | iOS Engineer Intern | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/1b81c7c7-6cb1-458c-8f58-06b5f3cc7f46) | 25d |
+| **GeoComply** | Software Engineer Intern - Infrastructure & Platform | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/4e25633d-46b5-4d0b-982a-49d75de27e3d) | 25d |
+| **Cadence** | Intern Software Engineer - Summer 2027 - Three Month Duration | London, Edinburgh | [Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57171-1) | 25d |
+| **Cadence** | Intern Software Engineer - Summer 2027 - Three Month Duration | London, Edinburgh | [Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170) | 25d |
+| **AEM** | Software Development Intern - Diver-Office/Field Product Update | Amsterdam | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679416) | 25d |
+| **AEM** | Software Development Intern - Smart Field Planning & Routing Tool | Amsterdam | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679446) | 25d |
+| **Marvell** | Software Engineer Intern | Taipei | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Taipei/Software-Engineer-Intern_2604450) | 26d |
+| **Marvell** | Intern - Firmware Engineer | Taipei | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Taipei/Intern--Firmware-Engineer_2604259) | 26d |
+| **Apple** | Software Engineering Intern - File Previewing & Editing - Quick Look and Preview | Paris | [Apply](https://jobs.apple.com/en-us/details/200695428-2911) | 26d |
+| **xAGI Labs** | SDE Intern | Bengaluru | [Apply](https://app.dover.io/apply/job/65e62f56-3224-48cb-bd2a-8b4a1a2a3a7b/) | 27d |
+| **Titan OS** | Backend Developer Intern | Barcelona, Madrid | [Apply](https://apply.workable.com/titanos/j/5B811BC278/) | 27d |
+| **Sanovio** | Software Engineering Intern - Full-Stack | Munich, Berlin | [Apply](https://jobs.ashbyhq.com/sanovio/65238ab9-20a4-4942-bafa-137068782138) | 27d |
+| **SQLI** | DevOps & Cloud Engineering Internship | Brussels | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160901719-devops-cloud-engineering-internship?oga=true) | 27d |
+| **SQLI** | Software Testing & QA Internship | Brussels | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160904189-software-testing-qa-internship?oga=true) | 27d |
+| **PayPal** | Software Engineer Intern - Backend | Singapore | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) | 27d |
+| **PayPal** | Full Stack Software Engineer Intern | Singapore | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930) | 27d |
+| **Musixmatch** | Frontend Intern | Milan | [Apply](https://jobs.lever.co/musixmatch/0f23c905-8595-4a2e-b33a-d79723b4b753) | 27d |
+| **Imitation Machines** | Intern: Robotics Software Engineer — 🔒 Filled · Accepting expressions of interest | Sydney | [Apply](https://app.dover.io/apply/job/c260e053-6f1e-4066-ba0c-9c0a7ec83fd0/) | 27d |
+| **Imitation Machines** | Internship in Robot Learning / Imitation Learning / Robotics Software - unpaid | Sydney | [Apply](https://app.dover.io/apply/job/2452e130-684b-43f1-a04e-287f17ea0dca/) | 27d |
+| **Fifty-Five** | Data Analyst Consultant Intern - H/F | Paris | [Apply](https://apply.workable.com/fifty-five/j/D8F4443694/) | 27d |
+| **Danone** | INTERNSHIP - GLOBAL MARKETING CONTENT DEVELOPER - Paris - March 2027 - H/F | Paris | [Apply](https://enapply-danone.icims.com/jobs/29157/internship---global-marketing-content-developer---paris---march-2027---%28h-f%29/job) | 27d |
+| **Danone** | INTERNSHIP - Quality & Food Safety Data Analytics & Digitalization - February 2027 - W/M | Paris | [Apply](https://enapply-danone.icims.com/jobs/29864/internship---quality-%26-food-safety-data-analytics-%26-digitalization---february-2027---%28w-m%29/job) | 27d |
+| **Cerved** | Financial Data Analyst Intern | Milan | [Apply](https://cerved.wd3.myworkdayjobs.com/en-US/cerved/job/Mangone-Italy/Financial-Data-Analyst-Intern_R-0000003669) | 27d |
+| **Ainyx** | Developer Advocacy/Relations Intern | Bengaluru | [Apply](https://app.dover.io/apply/job/fa1b6d3e-7199-49eb-96d7-8415f8128e54/) | 27d |
+| **Ainyx** | Frontend Engineering Intern - React | Bengaluru | [Apply](https://app.dover.io/apply/job/cfa6913f-7ee2-466f-8097-1e8c7afd5942/) | 27d |
+| **Ainyx** | Software Engineering Intern - Backend | Bengaluru | [Apply](https://app.dover.io/apply/job/77bfe84c-1c21-4116-b599-abc383009898/) | 27d |
+| **AVEVA** | Software Developer Intern - UK | London, Cambridge | [Apply](https://aveva.wd3.myworkdayjobs.com/en-US/aveva_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082) | 27d |
+| **AVEVA** | Software Developer Intern - UK | London, Cambridge | [Apply](https://aveva.wd3.myworkdayjobs.com/en-US/aveva_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084) | 27d |
+| **Visa** | Software Engineer Intern | Warsaw | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2) | 28d |
+| **Visa** | Software Engineer Intern | Warsaw | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-1) | 28d |
+| **T-Fashion** | Software Development Intern - Web/Front End | Istanbul | [Apply](https://app.dover.io/apply/job/76c00fb1-fd11-4467-b23f-785945d59fd8/) | 28d |
+| **T-Fashion** | Software Development Intern - Web/Back End | Istanbul | [Apply](https://app.dover.io/apply/job/60269206-87b3-468b-985c-8036103afffa/) | 28d |
+| **NVIDIA** | Software Engineering Intern - NCCL - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--NCCL---2027_JR2029488) | 28d |
+| **NVIDIA** | Software Engineering Intern - Neural Reconstruction and Rendering - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--Neural-Reconstruction-and-Rendering---2027_JR2029925) | 28d |
+| **Lesaffre** | Data Analyst Internship - M/F - 6 Months | Paris | [Apply](https://jobs.smartrecruiters.com/Lesaffre/744000146177729-data-analyst-internship-m-f-6-months?oga=true) | 28d |
+| **Google** | Software Engineering Intern - Summer 2027 | Shanghai | [Apply](https://www.google.com/about/careers/applications/jobs/results/95046224276529862) | 28d |
+| **Criteo** | Software Engineer Intern - Backend or Fullstack | Paris | [Apply](https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Grenoble/Software-Engineer-Intern---Backend-or-Fullstack_r13375) | 28d |
+| **Criteo** | Software Engineer Intern - Front-End or Fullstack | Paris | [Apply](https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Software-Engineer-Intern---Front-End-or-Fullstack_r16311) | 28d |
+| **Bentley Systems** | Software Quality Analyst - Intern | Istanbul | [Apply](https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Turkiye-Ankara-Office/Software-Quality-Analyst--Intern_R62) | 28d |
+| **Bear Robotics** | 인재풀 Software Engineer Intern | Seoul | [Apply](https://bear-robotics.breezy.hr/p/08475cfe4fd7-injaepul-software-engineer-intern) | 28d |
+| **Analog Devices** | Software Quality Assurance - SQA Intern | Madrid | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Spain-Valencia-Cortes-Valencianas/Software-Quality-Assurance--SQA--Intern_R267320) | 28d |
 | **Publicis Groupe** | Data Analyst Intern | Singapore | [Apply](https://careers-publicisgroupe.icims.com/jobs/178728/job) | 1mo |
 | **Aries Global** | Software Engineer Intern | London | [Apply](https://jobs.ashbyhq.com/ariesglobal/f5f204ad-8b51-4aee-a269-9a5d2ee7e3b8) | 1mo |
 | **Airbus** | Internship - d/f/m within the mission software department | Berlin | [Apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Donauwrth/Internship--d-f-m--within-the-mission-software-department_JR10434978) | 1mo |
@@ -227,7 +221,6 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **Amazon** | SLAM / Computer Vision Intern - RIVR | Zurich | [Apply](https://www.amazon.jobs/jobs/10595274/apply) | 1mo |
 | **NVIDIA** | LLM Reinforcement Learning Framework Intern - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/LLM-Reinforcement-Learning-Framework-Intern---2027_JR2027624) | 1mo |
 | **Thermo Fisher Scientific** | Manufacturing Data Analyst - Internship | Milan | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Monza-Italy/Manufacturing-Data-Analyst---Internship_R-01374107) | 1mo |
-| **Roche** | Intern : Data & Analytics Specialist | Kuala Lumpur | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Petaling-Jaya/Intern---Data---Analytics-Specialist_202610-127835) | 1mo |
 | **Western Digital** | Internship - Data Engineering | Kuala Lumpur | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000158655189-internship-data-engineering-?oga=true) | 1mo |
 | **Amazon** | 2027 Software Dev Engineer Intern - Haifa - Israel | Tel Aviv | [Apply](https://www.amazon.jobs/jobs/10592105/apply) | 1mo |
 | **Amazon** | 2027 Software Dev Engineer Intern - Tel-Aviv - Israel | Tel Aviv | [Apply](https://www.amazon.jobs/jobs/10592104/apply) | 1mo |
@@ -240,7 +233,6 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **TikTok** | Backend Software Engineer - Intern - Global E-Commerce - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7700820444199225653) | 1mo |
 | **Skydio** | Autonomy Engineer Intern - Simulation & Robotics - 2027 - Zurich | Zurich | [Apply](https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a) | 1mo |
 | **Skydio** | Autonomy Engineer Intern - Reinforcement Learning - 2027 - Zurich | Zurich | [Apply](https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a) | 1mo |
-| **CapitaLand** | Intern - Audit - Data Analytics - Jan 27 - Jun 27 | Singapore | [Apply](https://capitaland.wd3.myworkdayjobs.com/en-US/capitalandinvestmentcareers/job/Singapore-Central-Singapore/Intern--Audit--Data-Analytics---Jan-27---Jun-27-_JR005089) | 1mo |
 | **Pernod Ricard** | Cloud and Infrastructure Intern - Paris - January 2027 | Paris | [Apply](https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Paris/Cloud-and-Infrastructure-Intern---Paris---January-2027_JR-055318) | 1mo |
 | **NVIDIA** | Software Engineer Intern - NVEX - 2027 | Beijing | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Beijing/Software-Engineer-Intern---NVEX--2027_JR2028186) | 1mo |
 | **NVIDIA** | Reinforcement Learning and World Model for Autonomous Simulation Intern - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Reinforcement-Learning-and-World-Model-for-Autonomous-Simulation-Intern---2027_JR2028022) | 1mo |
@@ -269,8 +261,8 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **Eclipse Automation** | Software Developer Co-op | Cambridge | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/candidateportal/jobs/4184) | 1mo |
 | **Adobe** | 2027 Intern- Software Engineer | Zurich | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Basel/XMLNAME-2027-Intern--Software-Engineer_R173015) | 1mo |
 | **Palantir** | Software Engineer, Internship - Query Engines | London | [Apply](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) | 1mo |
-| **Taktile** | Software Engineer Internship for HPI Students | Berlin | [Apply](https://jobs.ashbyhq.com/taktile/e8f17427-9dbf-49ae-9401-bcd0f3e13f4a) | 1mo |
-| **Singapore Post** | Intern - Data Analytics - Post Office Network | Singapore | [Apply](https://singpost.wd3.myworkdayjobs.com/en-US/externalcareerssite/job/Singapore/Intern--Data-Analytics--Post-Office-Network-_R-103207) | 1mo |
+| **Taktile** | Software Engineer Internship for HPI Students | Berlin | [Apply](https://jobs.ashbyhq.com/taktile/e8f17427-9dbf-49ae-9401-bcd0f3e13f4a) | 2mo |
+| **Singapore Post** | Intern - Data Analytics - Post Office Network | Singapore | [Apply](https://singpost.wd3.myworkdayjobs.com/en-US/externalcareerssite/job/Singapore/Intern--Data-Analytics--Post-Office-Network-_R-103207) | 2mo |
 | **TTP** | Summer Internship - Software Engineering Consultant - 2027 | London | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149038758-summer-internship-software-engineering-consultant-2027?oga=true) | 2mo |
 | **GXS** | Software Engineering Internship | Bengaluru | [Apply](https://gxs.wd3.myworkdayjobs.com/en-US/grxst/job/Bangalore-India/Software-Engineering-Internship_R-2026-10-101982) | 2mo |
 | **Amazon** | 2027 Software Dev Engineer Intern - ZAF | Johannesburg | [Apply](https://www.amazon.jobs/jobs/10576864/apply) | 2mo |
@@ -325,14 +317,12 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **Amazon** | 2027 Software Dev Engineer Intern - Poland | Warsaw | [Apply](https://www.amazon.jobs/jobs/10555873/apply) | 2mo |
 | **Amazon** | 2027 Software Dev Engineer Intern - Luxembourg | Luxembourg | [Apply](https://www.amazon.jobs/jobs/10554706/apply) | 2mo |
 | **Amazon** | 2027 Software Dev Engineer Intern - Spain | Madrid | [Apply](https://www.amazon.jobs/jobs/10555855/apply) | 2mo |
-| **Stripe** | Integration Reliability Engineer Intern, Technical Operations | Singapore | [Apply](https://stripe.com/jobs/search?gh_jid=8186367) | 2mo |
 | **Amazon** | 2027 Software Dev Engineer Intern - United Kingdom | London | [Apply](https://www.amazon.jobs/jobs/10554586/apply) | 2mo |
 | **BlockTech** | Software Engineer - Internship - Summer '27 | Singapore | [Apply](https://jobs.ashbyhq.com/blocktech/0b610536-94c4-4a42-b937-c163ea2cc8a1) | 2mo |
 | **Talos** | Software Engineer Intern - Infrastructure | London | [Apply](https://jobs.ashbyhq.com/Talos-Trading/f2a0aaa2-af88-4715-9f2d-8f61bd5e2935) | 2mo |
 | **Clearwater Analytics** | Software Development Intern | London | [Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---London/Software-Development-Intern_R12097) | 2mo |
-| **Clearwater Analytics** | Software Development Intern | London | [Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---London/Software-Development-Intern_R12096) | 2mo |
-| **GoVenti** | C++ Software Engineer Intern - Control | Singapore | [Apply](https://jobs.ashbyhq.com/GoVenti/52c162ad-20c4-4db0-ae4f-cc4d1218bc67) | 2mo |
-| **DV Trading** | 2027 Software Developer Intern - DV QES | Hong Kong | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733880005) | 2mo |
+| **GoVenti** | C++ Software Engineer Intern - Control | Singapore | [Apply](https://jobs.ashbyhq.com/GoVenti/52c162ad-20c4-4db0-ae4f-cc4d1218bc67) | 3mo |
+| **DV Trading** | 2027 Software Developer Intern - DV QES | Hong Kong | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733880005) | 3mo |
 | **Scale AI** | Software Engineering Intern - Summer 2027 | Doha | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | 3mo |
 | **Microsoft** | Cloud Solution Architecture Intern | Brussels | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556998387) | 3mo |
 | **Figma** | Software Engineer Intern - London - United Kingdom - Summer 2027 | London | [Apply](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) | 3mo |
@@ -387,19 +377,18 @@ A community-maintained, auto-aggregated list of **student internships across EME
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | --- | --- |
-| **Statkraft** | Internship as Quantitative Analyst - m/f/d in Intraday Trading | Berlin | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000166292964-internship-as-quantitative-analyst-m-f-d-in-intraday-trading?oga=true) | 5d |
-| **Keyrock** | DeFi Quant Trader Intern - Digital Assets Market Making - Brussels | London | [Apply](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) | 5d |
-| **Euronext** | Quantitative Research Intern - Factor Investing & Index Construction | Paris | [Apply](https://hrhub.wd3.myworkdayjobs.com/en-US/euronext_career_page/job/Paris/Quantitative-Research-Intern---Factor-Investing---Index-Construction_R30049) | 5d |
-| **Marshall Wace** | Quant Developer Intern - Hong Kong 2027 | Hong Kong | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8857614002) | 7d |
-| **Marshall Wace** | Quant Research Intern - London - 2027 | London | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002) | 7d |
-| **EDF Trading** | Intraday Trading Intern - AI Integration | Paris | [Apply](https://edftrading.wd1.myworkdayjobs.com/en-US/edftrading/job/Paris/Intraday-Trading-Intern--AI-Integration_JR1001547) | 16d |
-| **Graviton Research Capital** | Quantitative Researcher PhD - 2027 Internship | Amsterdam | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002) | 18d |
-| **Schonfeld** | 2027 PhD Quantitative Research Intern | London | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8400915) | 24d |
-| **Marshall Wace** | Investment and Trading Intern | Hong Kong | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8950313002) | 26d |
-| **Euronext** | Quant Analyst Intern | Paris | [Apply](https://hrhub.wd3.myworkdayjobs.com/en-US/euronext_career_page/job/Paris/Quant-Analyst-Intern_R29496) | 26d |
-| **Susquehanna International Group** | Quantitative Trader Internship: November 2027 | Sydney | [Apply](https://careers-sig.icims.com/jobs/11194/quantitative-trader-internship%3a-november-2027/job) | 27d |
-| **Keyrock** | Innovation Quant Developer Intern - DeFi/Corporate Development - London | London | [Apply](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) | 27d |
-| **Keyrock** | DeFi Quant Trader Intern - Credit - London | London | [Apply](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) | 27d |
+| **Statkraft** | Internship as Quantitative Analyst - m/f/d in Intraday Trading | Berlin | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000166292964-internship-as-quantitative-analyst-m-f-d-in-intraday-trading?oga=true) | 6d |
+| **Keyrock** | DeFi Quant Trader Intern - Digital Assets Market Making - Brussels | London | [Apply](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) | 6d |
+| **Euronext** | Quantitative Research Intern - Factor Investing & Index Construction | Paris | [Apply](https://hrhub.wd3.myworkdayjobs.com/en-US/euronext_career_page/job/Paris/Quantitative-Research-Intern---Factor-Investing---Index-Construction_R30049) | 6d |
+| **Marshall Wace** | Quant Developer Intern - Hong Kong 2027 | Hong Kong | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8857614002) | 8d |
+| **Marshall Wace** | Quant Research Intern - London - 2027 | London | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002) | 8d |
+| **EDF Trading** | Intraday Trading Intern - AI Integration | Paris | [Apply](https://edftrading.wd1.myworkdayjobs.com/en-US/edftrading/job/Paris/Intraday-Trading-Intern--AI-Integration_JR1001547) | 17d |
+| **Graviton Research Capital** | Quantitative Researcher PhD - 2027 Internship | Amsterdam | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002) | 19d |
+| **Marshall Wace** | Investment and Trading Intern | Hong Kong | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8950313002) | 27d |
+| **Euronext** | Quant Analyst Intern | Paris | [Apply](https://hrhub.wd3.myworkdayjobs.com/en-US/euronext_career_page/job/Paris/Quant-Analyst-Intern_R29496) | 27d |
+| **Susquehanna International Group** | Quantitative Trader Internship: November 2027 | Sydney | [Apply](https://careers-sig.icims.com/jobs/11194/quantitative-trader-internship%3a-november-2027/job) | 28d |
+| **Keyrock** | Innovation Quant Developer Intern - DeFi/Corporate Development - London | London | [Apply](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) | 28d |
+| **Keyrock** | DeFi Quant Trader Intern - Credit - London | London | [Apply](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) | 28d |
 | **EDF Trading** | Quantitative Analyst Intern | Paris | [Apply](https://edftrading.wd1.myworkdayjobs.com/en-US/edftrading/job/Paris/Quantitative-Analyst-Intern_JR1001542) | 1mo |
 | **Keyrock** | Innovation Quant Developer Intern - DeFi/Corporate Development - Brussels | Brussels | [Apply](https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7) | 1mo |
 | **Keyrock** | DeFi Quant Trader Intern - Credit - Brussels | Brussels | [Apply](https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24) | 1mo |
@@ -416,7 +405,7 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **Man Group** | Quant Research Analyst Intern | Shanghai | [Apply](https://job-boards.eu.greenhouse.io/mangroup/jobs/4982410101) | 2mo |
 | **BlockTech** | Quantitative Researcher - Internship - Summer '27 | Singapore | [Apply](https://jobs.ashbyhq.com/blocktech/bf4262c6-4bfc-4359-a983-1c01e95f7a3f) | 2mo |
 | **Talos** | Software Engineer Intern - Trading | London | [Apply](https://jobs.ashbyhq.com/Talos-Trading/42cad756-c312-4142-a9b7-18ed76f61c5d) | 2mo |
-| **DV Trading** | 2027 Quantitative Research Intern - DV QES | Hong Kong | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733877005) | 2mo |
+| **DV Trading** | 2027 Quantitative Research Intern - DV QES | Hong Kong | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733877005) | 3mo |
 | **Euronext** | Quant Intern | Paris | [Apply](https://hrhub.wd3.myworkdayjobs.com/en-US/euronext_career_page/job/Paris/Quant-Intern_R28574) | 3mo |
 | **Barclays** | Quantitative Finance Associate Off Cycle Internship Programme 2027 London | London | [Apply](https://barclays.wd3.myworkdayjobs.com/en-US/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/Quantitative-Finance-Associate-Off-Cycle-Internship-Programme-2027-London_JR-0000124685) | 3mo |
 | **Tower Research Capital** | Quantitative Researcher Intern - Bachelor's or Master's | Hong Kong | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168750) | 3mo |
@@ -441,178 +430,187 @@ A community-maintained, auto-aggregated list of **student internships across EME
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | --- | --- |
-| **Snowflake** | Applied AI Intern - Warsaw 2027 | Warsaw | [Apply](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) | 🆕 |
-| **Sia** | Final year internship - Data Scientist & AI Consultant | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000166888951-final-year-internship-data-scientist-ai-consultant?oga=true) | 🆕 |
-| **Roland Berger** | AI Campus Network: Goethe-Universität x Roland Berger | Frankfurt, Berlin | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000166935474-ai-campus-network-goethe-universitat-x-roland-berger?oga=true) | 🆕 |
-| **Philips** | From Idea to AI Agent: Engineering Internship - Master | Amsterdam | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/From-Idea-to-AI-Agent--Engineering-Internship--Master-_596226) | 🆕 |
-| **NXP Semiconductors** | Intern - f/m/d AI-Driven Data Analysis for Non-Volatile Memory Design | Berlin | [Apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Hamburg/Intern--f-m-d--AI-Driven-Data-Analysis-for-Non-Volatile-Memory-Design_R-10066893) | 🆕 |
-| **NVIDIA** | KHAI Agentic AI Platform Intern-2027 | Hanoi, Ho Chi Minh City | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/KHAI-Agentic-AI-Platform-Intern-2027_JR2031448) | 🆕 |
-| **Honeywell** | Intern - Master's Thesis - m/w/d - Generative AI in Industrial Automation - Beckhoff TwinCAT | Berlin | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163692) | 🆕 |
-| **FINN** | Support Operations Intern - Automation & AI - m/w/d | Munich, Berlin | [Apply](https://jobs.lever.co/finn/9f3e734b-b15b-441a-a2d8-5352fbb7a47e) | 🆕 |
-| **ABB** | Internship - AI Specialist | Milan | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Frosinone-Frosinone-Italy/Internship---AI-Specialist_JR00055011) | 🆕 |
-| **Viridien** | AI IT Governance and Compliance Intern | Paris | [Apply](https://cgg.wd103.myworkdayjobs.com/en-US/viridiencareers/job/Massy-France/AI-IT-Governance-and-Compliance-Intern_JR101613-1) | 2d |
-| **Viridien** | AI IT Governance and Compliance Intern | Paris | [Apply](https://cgg.wd103.myworkdayjobs.com/en-US/viridiengraduate/job/Massy-France/AI-IT-Governance-and-Compliance-Intern_JR101613) | 2d |
-| **NVIDIA** | Software Engineer Intern - AI Agent Platform - Summer 2027 | Ho Chi Minh City | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453) | 2d |
-| **NVIDIA** | AI Engineering Intern - Speech Recognition | Ho Chi Minh City | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1) | 2d |
-| **Motorola Solutions** | Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27 | London | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/London-UK/Cybersecurity---AI-Analyst-Intern-----Intern-Placement-12-Months---Summer-27_R70593) | 2d |
-| **Intel** | Research Scientist Intern - Graphics - ML - m/f/d | Munich, Berlin | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) | 2d |
-| **GlobalFoundries** | Intern - AI Runtime Software | Amsterdam | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008) | 2d |
-| **TikTok** | AI Data Operations Business Analyst - Project Intern - TikTok AI Data Service and Operations - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7717924456813086981) | 3d |
-| **TikTok** | AI Reinforcement Training Spanish Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7717694178517436677) | 4d |
-| **SAS** | Technical Intern- AI & Industrial Analytics Engineering - CareerStart Internship Program | New Delhi | [Apply](https://global-sas.icims.com/jobs/43481/technical-intern--ai-%26-industrial-analytics-engineering-%7c-careerstart-internship-program--%c2%a0/job) | 4d |
-| **SAS** | CareerStart@SAS 2027 - Agentic AI and Pattern recognition intern | Riyadh | [Apply](https://global-sas.icims.com/jobs/43396/careerstart%40sas-2027---agentic-ai-and-pattern-recognition-intern/job) | 4d |
-| **SAS** | CareerStart@SAS 2027 -AI and Analytics System Engineer Public-intern | Frankfurt, Berlin | [Apply](https://global-sas.icims.com/jobs/47720/careerstart%40sas-2027--ai-and-analytics--system-engineer-public-intern/job) | 4d |
-| **NVIDIA** | Deep Learning Algorithm Engineering Intern - 2027 | Warsaw | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1) | 4d |
-| **NVIDIA** | Deep Learning Performance Intern - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Deep-Learning-Performance-Intern---2027_JR2026743) | 4d |
-| **Micron Technology** | Intern - NAND Product Engineering - Probe AI/ML | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401) | 4d |
-| **Intel** | AI intern | Shenzhen | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Shenzhen/AI-intern_JR0289828) | 4d |
-| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Madrid | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56889) | 4d |
-| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Madrid | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56890) | 4d |
-| **Vanderlande** | Internship: Building the Future of Work with Low-Code AI Skills for Vanderlande | Amsterdam | [Apply](https://vanderlande.wd3.myworkdayjobs.com/en-US/careers/job/Veghel-Netherlands/Build-the-future-of-work--Create-reusable-AI-skills-for-Vanderlande_JR38184) | 5d |
-| **Sia** | Final year internship - Data Scientist & AI Consultant | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000166272439-final-year-internship-data-scientist-ai-consultant?oga=true) | 5d |
-| **Sanofi** | internship 6 months data science and AI content | Paris | [Apply](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Lyon/internship-6-months-data-science-and-AI-content_R2881600) | 5d |
-| **Reonic** | Intern Solutions Engineer - DACH - AI x Greentech - m/f/d | Berlin | [Apply](https://jobs.ashbyhq.com/reonic/dbd7c323-b413-456c-bcf6-e4ff648686a1) | 5d |
-| **Plaud** | Applied AI Engineer Intern SG | Singapore | [Apply](https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e) | 5d |
-| **NVIDIA** | Arch Intern - AI Video Enhancement - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025) | 5d |
-| **NVIDIA** | ASIC Intern - AI Design Agents - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026) | 5d |
-| **Micron Technology** | Intern- Data Scientist | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293) | 5d |
-| **Gameloft** | AI Engineer Intern - Project: Talking Toy | Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/Gameloft/744000166105761-ai-engineer-intern-project-talking-toy-?oga=true) | 5d |
-| **Barclays** | 2027 Customer and Digital - Data Science Summer Internship Programme Glasgow | London | [Apply](https://barclays.wd3.myworkdayjobs.com/en-US/external_career_site_barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291) | 5d |
-| **Akur8** | AI Engineer Internship | Paris | [Apply](https://jobs.ashbyhq.com/akur8/ce70226d-7e64-4f9b-bda6-509f5db7b7ba) | 5d |
-| **Virbac** | Stage Développeur IA / AI Developer Intern - GCP & Vibecoding - H/F | Paris | [Apply](https://virbac.wd103.myworkdayjobs.com/en-US/career/job/Carros-France/Stage-Dveloppeur-IA---AI-Developer-Intern--GCP---Vibecoding---H-F-_R5095-1) | 6d |
-| **Roland Berger** | AI Campus Network: Goethe-Universität x Roland Berger | Frankfurt, Berlin | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000165971749-ai-campus-network-goethe-universitat-x-roland-berger?oga=true) | 6d |
-| **Roche** | Machine Learning & AI Intern - Drug Discovery - Basel - 6 months | Zurich | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Machine-Learning---AI-Intern---Drug-Discovery--Basel--6-months-_202612-131127) | 6d |
-| **Philips** | Internship: AI Agents for Systems Quality Engineering | Amsterdam | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/Internship--AI-Agents-for-Systems-Quality-Engineering_596228) | 6d |
-| **Philips** | Intern - AI Agent Development | Beijing | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Beijing/Intern---AI-Agent-Development_596737) | 6d |
-| **MSD** | Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services | Amsterdam | [Apply](https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/NLD---North-Brabant---Boxmeer/Intern--Bachelors-or-Master-Data-Science-Chemometrics--Biopharmaceutical-Engineering--Automation-Engineering---Biotechnology-Services_R430912-1) | 6d |
-| **Intel** | AI Software Engineer Intern | Shanghai | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837) | 6d |
-| **Bosch** | AI Engineer Intern - 6-month fulltime Internship | Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165920789-ai-engineer-intern-6-month-fulltime-internship-?oga=true) | 6d |
-| **Apple** | Internship - Applied Machine Learning - Developer Publications Intelligence | London | [Apply](https://jobs.apple.com/en-us/details/200698078-2114) | 6d |
-| **American Express** | Data Science Intern | Singapore | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017298) | 6d |
-| **Lombard Odier** | AI Innovation Intern - Private Banking - 6 months | Madrid | [Apply](https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842) | 7d |
-| **Bybit** | Backend and AI Agent Development Intern | Hong Kong | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101) | 7d |
-| **Airbus** | intern - d/f/m AI-Driven Aerodynamic Simulations | Berlin | [Apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Manching/intern--d-f-m---AI-Driven-Aerodynamic-Simulations_JR10460263) | 7d |
-| **Woven by Toyota** | AI / ML Engineer - Digital Twin Platform - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8) | 9d |
-| **Thermo Fisher Scientific** | Intern Software Engineer - AI Escalation Support | Amsterdam | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038) | 9d |
-| **Thermo Fisher Scientific** | AI intern autonomous diagnostics | Amsterdam | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111) | 9d |
-| **Roche** | AI Patient Simulation Internship - 6 months as of March 2027 in Basel | Zurich | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/AI-Patient-Simulation-Internship--6-months-as-of-March-2027-in-Basel-_202611-130671) | 9d |
-| **Philips** | Internship: AI Tool Development - non-thesis | Amsterdam | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/Internship--AI-Tool-Development--non-thesis-_596207) | 9d |
-| **NVIDIA** | Applied Deep Learning Algorithm Intern - Autonomous Driving - 2027 | Beijing | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Beijing/Applied-Deep-Learning-Algorithm-Intern---Autonomous-Driving--2027_JR2030779-1) | 9d |
-| **Johnson & Johnson** | Summer Intern - AI/ML | Zurich | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Allschwil-Basel-Country-Switzerland/Summer-Intern---AI-ML_R-114729) | 9d |
-| **Johnson & Johnson** | Summer Intern - AI/ML | Brussels | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Beerse-Antwerp-Belgium/Summer-Intern---AI-ML_R-114728) | 9d |
-| **Johnson & Johnson** | Summer Intern - AI/ML | Amsterdam | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Leiden-South-Holland-Netherlands/Summer-Intern---AI-ML_R-114731) | 9d |
-| **Johnson & Johnson** | Summer Intern - AI/ML | Prague | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Prague-Czechia/Summer-Intern---AI-ML_R-114730) | 9d |
-| **Johnson & Johnson** | Summer Intern - AI/ML | London | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002) | 9d |
-| **Jar** | AI Video Editor Intern | Bengaluru | [Apply](https://changejar.applytojob.com/apply/as8bGIhrj7/AI-Video-Editor-Intern) | 9d |
-| **Hitachi** | Internship in AI-Assisted Power Systems Development - f/m/d | Zurich | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-AI-Assisted-Power-Systems-Development--f-m-d-_R0152430) | 9d |
-| **Hitachi** | Internship in AI-Assisted Power Module Development - f/m/d | Zurich | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-AI-Assisted-Power-Module-Development--f-m-d-_R0153847) | 9d |
-| **Enza Zaden** | Intern Data Science France | Paris | [Apply](https://enzazaden.wd103.myworkdayjobs.com/en-US/enza-careers/job/Allonnes-France/Intern-Data-Science-France_JR106032) | 9d |
-| **Ekimetrics** | 2027 Summer Internship July to Dec - 6 Months - Data Science & Marketing Effectiveness - London | London | [Apply](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b) | 9d |
-| **Aumovio** | Resilient AI Engineering Intern - IDA:00055 | Singapore | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000165158959-resilient-ai-engineering-intern-ida-00055-?oga=true) | 9d |
-| **Accenture** | Data & AI Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Data---AI-Internship-Program--She-He-They-_R00377934) | 9d |
-| **TikTok** | Data Science Project Intern - TikTok LIVE - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7701293147020052741) | 10d |
-| **Rakuna** | AI Transformation & Operations Coordinator - Hanoi-Full time Internship & Full-time | Hanoi, Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/RAKUNA1/744000164950499-ai-transformation-operations-coordinator-hanoi-full-time-internship-full-time-?oga=true) | 10d |
-| **Proofpoint** | AI Research Intern | Hyderabad | [Apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075) | 10d |
-| **PayPal** | PaaS AI Infrastructure & Agents Intern | Beijing | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820) | 10d |
-| **Neolytix** | Business Process Intern - AI & Automation | Manila | [Apply](https://careers.neolytix.com/apply/gmT8ADD1ji/Business-Process-Intern-AI-Automation) | 10d |
-| **Motional** | Machine Learning Intern - Perception- End-to-end - synthetic data - VLMs | Singapore | [Apply](https://motional.com/open-positions/?gh_jid=8223062003#/8223062003) | 10d |
-| **GoTo** | Data Scientist Intern - KYC | Jakarta | [Apply](https://jobs.lever.co/GoToGroup/8724475c-9076-4d99-b31b-edb5f2401cab) | 10d |
-| **Aptura** | AI Operations Intern | London | [Apply](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) | 10d |
-| **Alfa Laval** | AI & Digital Transformation intern - Engineering & Market Support | Copenhagen | [Apply](https://alfalaval.wd3.myworkdayjobs.com/en-US/alfa_laval_jobs/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836) | 10d |
-| **Qube Cinema** | AI Video Creator Intern - Generative Media & Brand Storytelling | Chennai | [Apply](https://qubecinema.applytojob.com/apply/ayiYp5Wt3E/AI-Video-Creator-Intern-Generative-Media-Brand-Storytelling) | 11d |
-| **NVIDIA** | Developer Technology Intern - AI SoC Performance - 2027 | Berlin | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) | 11d |
-| **NVIDIA** | Research Scientist Intern - 2027 | Zurich | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742) | 11d |
-| **Kenvue** | Data Science Intern - Global Consumer Care | Manila | [Apply](https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/Asia-Pacific-Philippines-Metro-Manila-Taguig/Data-Science-Intern---Global-Consumer-Care_2607050331W) | 11d |
-| **Celonis** | Intern AI & Management Consulting - Agentic Customer Journey | Madrid | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) | 11d |
-| **Woven by Toyota** | Junior ML Platform Engineer - AD - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986) | 13d |
-| **Woven by Toyota** | Applied Machine Learning Engineer - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1) | 13d |
-| **Woven by Toyota** | Machine Learning Engineer - Perception - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb) | 13d |
-| **Vocca** | AI Deployment Strategist - End-of-studies internship - 2K€/month | Paris | [Apply](https://jobs.ashbyhq.com/vocca/4811b26c-a3d6-47aa-88ff-82d18c81be46) | 13d |
-| **Sia** | Final year Internship - CIO - Data & AI Advisory | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000164587005-final-year-internship-cio-data-ai-advisory?oga=true) | 13d |
-| **Sia** | Final Year Internship - Consultant - CIO - Data & AI Advisory | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000164506070-final-year-internship-consultant-cio-data-ai-advisory?oga=true) | 13d |
-| **Sereact** | R&D Intern - Humanoid Robotics & Physical AI | Berlin | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) | 13d |
-| **Rosenxt** | AI Engineer Intern - With Allowance | Ho Chi Minh City | [Apply](https://rosennxt.wd103.myworkdayjobs.com/en-US/rosenxt/job/Ho-Chi-Minh/AI-Engineer-Intern---With-Allowance_JR101268) | 13d |
-| **PwC** | Risk Services - Risk AI Services Off-Cycle Internship - Jul - Dec 27 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Risk-Services---Risk-AI-Services-Off-Cycle-Internship--Jul---Dec-27-_777042WD) | 13d |
-| **Meta** | Research Scientist Intern - AI Core Machine Learning - MSc | Paris | [Apply](https://www.metacareers.com/jobs/2381366716034460) | 13d |
-| **Intact** | AI Developer - Internship/Co-op - Winter | Hong Kong | [Apply](https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Hong-Kong-Science-Park-HK/AI-Developer---Internship-Co-op--Winter-_R155388) | 13d |
-| **Intact** | Data Scientist - Internship/Co-op - Winter | Hong Kong | [Apply](https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Hong-Kong-Science-Park-HK/Data-Scientist---Internship-Co-op--Winter-_R155393) | 13d |
-| **Engelhart** | AI & Agentic Platform Intern - AI & software engineering sandwich placement year | London | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8429849) | 13d |
-| **ZEISS** | Internship Data Science - f/m/x | Berlin | [Apply](https://zeissgroup.wd3.myworkdayjobs.com/en-US/external/job/Oberkochen/Internship-Data-Science--f-m-x-_JR_1055629-2) | 14d |
-| **Microsoft** | AI for Science Internship - AI for biomolecular modelling and simulation | Berlin | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557106763) | 14d |
-| **LivaNova** | Intern Data Science | Milan | [Apply](https://livanova.wd5.myworkdayjobs.com/en-US/search/job/Milano-Italy/Intern-Data-Science_JR-15016) | 14d |
-| **CapitaLand** | Intern - Digital & Technology - Data & AI - Data Science - Off-cycle Jan - Jun 2027 | Singapore | [Apply](https://capitaland.wd3.myworkdayjobs.com/en-US/capitalandinvestmentcareers/job/Singapore-East-Singapore/Intern--Digital---Technology--Data---AI---Data-Science---Off-cycle-Jan---Jun-2027-_JR005158) | 14d |
-| **CapitaLand** | Intern - Data & AI - Data Engineering - Off-cycle Jan-Jun 2027 | Singapore | [Apply](https://capitaland.wd3.myworkdayjobs.com/en-US/capitalandinvestmentcareers/job/Singapore-East-Singapore/Intern--Data---AI--Data-Engineering---Off-cycle-Jan-Jun-2027-_JR005160) | 14d |
-| **Sia** | Final year internship - Marketing Data Scientist | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000164039714-final-year-internship-marketing-data-scientist?oga=true) | 16d |
-| **Renault** | Internship Implementarea de idei AI - F/M | Bucharest | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Implementarea-de-idei-AI--F-M-_JOBREQ_50287096) | 16d |
-| **Renault** | Internship Implementarea de idei AI - F/M | Bucharest | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Implementarea-de-idei-AI--F-M-_JOBREQ_50288656) | 16d |
-| **Red Bull** | Internship AI Product | Vienna | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164026999-internship-ai-product?oga=true) | 16d |
-| **QIMA** | AI Engineer - Internship - F/M | Hong Kong | [Apply](https://jobs.smartrecruiters.com/QIMA/744000164004725-ai-engineer-internship-f-m-?oga=true) | 16d |
-| **QIMA** | AI Engineer - Internship | Manila | [Apply](https://jobs.smartrecruiters.com/QIMA/744000164005739-ai-engineer-internship?oga=true) | 16d |
-| **Microsoft** | Cambridge Research Intern - Distributed AI systems for agentic workflows | London, Cambridge | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557106762) | 16d |
-| **Honeywell** | Intern Masters AI - m/f/d | Dublin | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161885) | 16d |
-| **Honeywell** | Intern Masters AI - m/f/d | Dublin | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161888) | 16d |
-| **Honeywell** | Intern Masters AI - m/f/d | Dublin | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161886) | 16d |
-| **Dell** | Data Science Undergraduate Intern | Singapore | [Apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D11255) | 16d |
-| **Celonis** | Intern Demo Experience & Applied AI | Madrid | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) | 16d |
-| **ASML** | Finance - Information Management internship: process improvement and AI | Amsterdam | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Veldhoven-Netherlands/Finance---Information-Management-internship--process-improvement-and-AI_J-00356793) | 16d |
-| **Qualcomm** | FY27 Intern - AI Solutions Engineer - 3 months - Riyadh | Riyadh | [Apply](https://careers.qualcomm.com/careers/job/446722155833) | 17d |
-| **Qualcomm** | FY27 Intern - Multimedia R&D Intern - Video & AI - 6 months - Stockholm - Bromma - Sweden | Stockholm | [Apply](https://careers.qualcomm.com/careers/job/446722110729) | 17d |
-| **Microsoft** | Research Intern - Machine Learning for Biology and Healthcare | London, Cambridge | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075448) | 17d |
-| **Microsoft** | Data Science - PhD Internship Opportunities | Zurich | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557072640) | 17d |
-| **Apple** | Apple Applied AI & Software Engineering Intern - Finance GBS - Shanghai | Shanghai | [Apply](https://jobs.apple.com/en-us/details/200691508-3715) | 17d |
-| **Zynga** | AI Artist Intern - UI - Socialpoint | Barcelona, Madrid | [Apply](https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004) | 18d |
-| **World Resources Institute** | Geospatial Data Scientist Intern - Urban Heat | Amsterdam | [Apply](https://wri.wd501.myworkdayjobs.com/en-US/wri/job/The-Hague-The-Netherlands/Geospatial-Data-Scientist-Intern---Urban-Heat_2026-JR100601) | 18d |
-| **TikTok** | AI Reinforcement Training Mandarin Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7712095516906670341) | 18d |
-| **TikTok** | AI Reinforcement Training Finnish Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7712097473955957045) | 18d |
-| **TikTok** | AI Reinforcement Training - Dutch Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7712097759408916741) | 18d |
-| **Thermo Fisher Scientific** | Intern - Computational / Data Scientist for Transmission Electron Microscopy - Materials Science | Amsterdam | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080) | 18d |
-| **NXP Semiconductors** | Software - Electrical - Industrial or Computer Engineering AI Internship | Amsterdam | [Apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Eindhoven/Software--Electrical--Industrial-or-Computer-Engineering-AI-Internship_R-10067974) | 18d |
-| **Mistral AI** | AI Scientist - Physics Models - Internship - Masters or Phd | Paris | [Apply](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2) | 18d |
-| **Mistral AI** | AI Scientist - Agentic Engineering - AI4Engineering - Internship - Masters or PhD | Paris | [Apply](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) | 18d |
-| **Meta** | Software Engineer Intern - Machine Learning - PhD | Singapore | [Apply](https://www.metacareers.com/jobs/992384923485156) | 18d |
-| **Lio** | AI Implementation Associate - Internship - all genders | Munich, Berlin | [Apply](https://jobs.ashbyhq.com/lio/54c3ae5d-de24-421e-ab5e-5f690993f491) | 18d |
-| **KLA** | Electrical AI Robotic Engineer - Internship | Singapore | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Singapore-Singapore/Electrical-AI-Robotic-Engineer--Internship-_2643499) | 18d |
-| **KLA** | AI/ML Engineer - Internship | Singapore | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698) | 18d |
-| **IMC Trading** | Deep Learning Research Intern - 2027 - Sydney | Sydney | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101) | 18d |
-| **Hitachi** | AI-Driven Full Stack Intern | Ho Chi Minh City | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148653) | 18d |
-| **Clarios** | Intern - m/w/d in AI & Digital Transformation | Berlin | [Apply](https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers/job/Germany-Hannover/Intern--m-w-d--in-AI---Digital-Transformation_WD51132) | 18d |
-| **Apple** | Software Engineering Intern - AI Tools for Hardware Engineering PM | Shanghai | [Apply](https://jobs.apple.com/en-us/details/200695874-3715) | 18d |
-| **Visa** | Data Science Intern | Dubai | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_talent_portal/job/AE---Dubai-United-Arab-Emirates/Data-Science-Intern_REF086789W) | 20d |
-| **TikTok** | Product Operations & AI Enablement Intern - 2027 Start - BS/MS - Project Intern - Global Monetization Product and Technology - 2027 Start | London | [Apply](https://lifeattiktok.com/search/7711336522423716101) | 20d |
-| **Prior Labs** | Research Scientist Intern - PhD - Cohort '27 | Berlin | [Apply](https://jobs.ashbyhq.com/prior-labs/4c1e34d6-b5b9-4b17-94a0-22dc838af20f) | 20d |
-| **NTT** | AI Engineer - Internship | Luxembourg | [Apply](https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Capellen-Luxembourg/AI-Engineer---Internship_R-152544-1) | 20d |
-| **Meta** | Research Scientist Intern - uLED Display Characterization - PhD | Dublin | [Apply](https://www.metacareers.com/jobs/1296888565955935) | 20d |
-| **MET Group** | AI & Automation Intern | Madrid | [Apply](https://jobs.smartrecruiters.com/METGroup/744000163424459-ai-automation-intern?oga=true) | 20d |
-| **GeoComply** | Machine Learning Engineer Intern | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/18d27a96-37c0-4905-b84a-72c24aa48458) | 20d |
-| **Euronext** | AI FinOps & Measurement intern | Paris | [Apply](https://hrhub.wd3.myworkdayjobs.com/en-US/euronext_career_page/job/Paris/AI-FinOps---Measurement-intern_R29566) | 20d |
-| **ABB** | Software Intern-Robot simulation & AI | Shanghai | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Shanghai-Shanghai-China/Software-Intern-Robot-simulation---AI_JR00053842) | 20d |
-| **ABB** | Software Intern-AI Agent | Shanghai | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Shanghai-Shanghai-China/Software-Intern-AI-Agent_JR00053832) | 20d |
-| **ABB** | R&D Intern-physical AI | Shanghai | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Shanghai-Shanghai-China/R-D-Intern-physical-AI_JR00053843) | 20d |
-| **Meta** | Research Scientist Intern - Photorealistic Telepresence - PhD | Zurich | [Apply](https://www.metacareers.com/jobs/1122232790428355) | 22d |
-| **Hitachi** | Generative AI Intern | Singapore | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Singapore-Central-Singapore-Singapore/Generative-AI-Intern_R0151693-1) | 22d |
-| **Damen Shiprepair Harlingen** | Internship: AI Adoption | Amsterdam | [Apply](https://damen.wd3.myworkdayjobs.com/en-US/damen_careers/job/Gorinchem/Internship--AI-Adoption_JR0019261) | 22d |
-| **Polpharma** | Intern - Young Talents program AI NextGen | Warsaw | [Apply](https://polpharma.wd3.myworkdayjobs.com/en-US/polpharma/job/Warszawa---Bobrowiecka/Intern--Young-Talents-program-AI-NextGen-_JR009943) | 24d |
-| **MSD** | Intern - HBO AI/Machine Learning or Bachelor ICT AI - QA Packaging | Amsterdam | [Apply](https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/NLD---North-Brabant---Boxmeer/Intern---HBO-AI-Machine-Learning-or-Bachelor-ICT-AI---QA-Packaging_R424672-1) | 24d |
-| **ING** | INTERNSHIP - Process Automation & AI Analyst | Luxembourg | [Apply](https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/Luxembourg-Sige-Lux-House/INTERNSHIP---Process-Automation---AI-Analyst_REQ-10125007) | 24d |
-| **TikTok** | Data R&D Full-Stack / AI Agent Project Intern - Data Product - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7709338932793919797) | 25d |
-| **Enpal** | Venture Development - AI Engineering - Internship | Berlin | [Apply](https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1) | 25d |
-| **Apple** | Software Engineering Intern - Full-Stack & AI Integration - Shanghai | Shanghai | [Apply](https://jobs.apple.com/en-us/details/200695373-3715) | 25d |
-| **Univers** | AI Business Consultant Intern | Singapore | [Apply](https://univers.breezy.hr/p/6299ce691d5b01-ai-business-consultant-intern) | 26d |
-| **Univers** | AI Forward Deployed Engineering - AI FDE Intern | Singapore | [Apply](https://univers.breezy.hr/p/14c6a4c5d8d501-ai-forward-deployed-engineering-ai-fde-intern) | 26d |
-| **Stella McCartney** | IT Infrastructure & AI Intern | Milan | [Apply](https://stellamccartney.wd3.myworkdayjobs.com/en-US/smcexternal/job/Via-Gibellini-Novara/IT-Infrastructure---AI-Intern_R3667) | 26d |
-| **Sanovio** | AI Engineering Intern | Munich, Berlin | [Apply](https://jobs.ashbyhq.com/sanovio/47a1c3a9-3329-48f9-9199-be9f164eded3) | 26d |
-| **Providence Equity** | AI Enablement Intern | London | [Apply](https://provequity.wd5.myworkdayjobs.com/en-US/pep_external_career_site/job/UK-London-72-Welbeck-Street/AI-Enablement-Intern_R541) | 26d |
-| **Imitation Machines** | Intern: Machine Learning - Imitation - RL and Robotics Research Engineer — 🔒 Filled · Accepting expressions of interest | Sydney | [Apply](https://app.dover.io/apply/job/8ed4d78e-5fef-402a-b6df-0580348c97e2/) | 26d |
-| **HP** | Data & AI Intern - Intelligent Operations | Madrid | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1) | 26d |
-| **HP** | Data & AI Intern - Intelligent Operations | Madrid | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519) | 26d |
-| **GravityxAI** | AI Intern | Bengaluru | [Apply](https://app.dover.io/apply/job/16e58ae6-e7ae-44e2-b1ca-89deef87e1da/) | 26d |
-| **UMA** | Research Scientist / Engineer Intern | Paris | [Apply](https://app.dover.io/apply/job/81b8f209-7e15-4c97-bfa7-b8b3af15e547/) | 27d |
-| **NVIDIA** | PhD Research Intern - AI for Climate and Weather Simulation - 2027 | London | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/UK-Remote/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2030004) | 27d |
-| **Meta** | Research Scientist Intern - LLM-Native Recommendation Systems - PhD | Singapore | [Apply](https://www.metacareers.com/jobs/1157475613903880) | 27d |
-| **Logitech** | Data Science Intern - 12-months contract | Dublin | [Apply](https://logitech.wd5.myworkdayjobs.com/en-US/logitech/job/Cork-Ireland/Data-Science-Intern_148685) | 27d |
-| **Criteo** | Machine Learning Engineer Intern | Paris | [Apply](https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Machine-Learning-Engineer-Intern_r14933) | 27d |
-| **Avanade** | Front-end Developer Intern - Sitecore & AI Academy | Milan | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Assago-Via-del-Mulino-11a/Front-end-Developer-Intern---Sitecore---AI-Academy_R00371685-1) | 27d |
-| **Adobe** | 2027 Intern - Research Scientist | London | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345) | 27d |
+| **TikTok** | AI Reinforcement Training - Portuguese Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7719496495213873413) | 🆕 |
+| **Syngenta** | Internship - Pipeline Data Science | Amsterdam | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266-internship-pipeline-data-science?oga=true) | 🆕 |
+| **Seekho** | AI Intern - 6 Months Onsite Internship | Bengaluru | [Apply](https://apply.workable.com/seekho/j/7B13E288CD/) | 🆕 |
+| **Rockwell Automation** | AI Agent & System Test Automation Intern | Singapore | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Singapore-Singapore/AI-Agent---System-Test-Automation-Intern_R26-6228) | 🆕 |
+| **PayPal** | Data Science Intern | Chennai | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) | 🆕 |
+| **PATH** | Data Analytics & AI Intern - Monitoring & Evaluation | New Delhi | [Apply](https://path.wd1.myworkdayjobs.com/en-US/external/job/India-Remote-New-Delhi/Data-Analytics---AI-Intern--Monitoring---Evaluation-_JR3017) | 🆕 |
+| **NVIDIA** | AI Acceleration and Optimization Intern - 2027 | Hanoi, Ho Chi Minh City | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/AI-Acceleration-and-Optimization-Intern---2027_JR2031426) | 🆕 |
+| **Motorola Solutions** | AI Automation - Intern | Bengaluru | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Bangalore-India/AI-Automation---Intern_R71000) | 🆕 |
+| **Microsoft** | Applied Scientist Intern - Spoken-Language Text Generation | London, Cambridge | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138179) | 🆕 |
+| **Microsoft** | Applied Scientist Intern - Conversational Agents | London, Cambridge | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138158) | 🆕 |
+| **Microsoft** | Applied Scientist Intern - Robust Multi-Person Detection | London, Cambridge | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138162) | 🆕 |
+| **Micron Technology** | Intern - Data Scientist | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1) | 🆕 |
+| **Hitachi** | AI-Driven Full Stack Intern - C#/.NET | Ho Chi Minh City | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148645) | 🆕 |
+| **Barclays** | 2027 Customer and Digital - Data Science Summer Internship Programme London | London | [Apply](https://barclays.wd3.myworkdayjobs.com/en-US/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301) | 🆕 |
+| **Snowflake** | Applied AI Intern - Warsaw 2027 | Warsaw | [Apply](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) | 1d |
+| **Sia** | Final year internship - Data Scientist & AI Consultant | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000166888951-final-year-internship-data-scientist-ai-consultant?oga=true) | 1d |
+| **Roland Berger** | AI Campus Network: Goethe-Universität x Roland Berger | Frankfurt, Berlin | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000166935474-ai-campus-network-goethe-universitat-x-roland-berger?oga=true) | 1d |
+| **Philips** | From Idea to AI Agent: Engineering Internship - Master | Amsterdam | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/From-Idea-to-AI-Agent--Engineering-Internship--Master-_596226) | 1d |
+| **NXP Semiconductors** | Intern - f/m/d AI-Driven Data Analysis for Non-Volatile Memory Design | Berlin | [Apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Hamburg/Intern--f-m-d--AI-Driven-Data-Analysis-for-Non-Volatile-Memory-Design_R-10066893) | 1d |
+| **NVIDIA** | KHAI Agentic AI Platform Intern-2027 | Hanoi, Ho Chi Minh City | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/KHAI-Agentic-AI-Platform-Intern-2027_JR2031448) | 1d |
+| **Honeywell** | Intern - Master's Thesis - m/w/d - Generative AI in Industrial Automation - Beckhoff TwinCAT | Berlin | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163692) | 1d |
+| **FINN** | Support Operations Intern - Automation & AI - m/w/d | Munich, Berlin | [Apply](https://jobs.lever.co/finn/9f3e734b-b15b-441a-a2d8-5352fbb7a47e) | 1d |
+| **ABB** | Internship - AI Specialist | Milan | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Frosinone-Frosinone-Italy/Internship---AI-Specialist_JR00055011) | 1d |
+| **Viridien** | AI IT Governance and Compliance Intern | Paris | [Apply](https://cgg.wd103.myworkdayjobs.com/en-US/viridiencareers/job/Massy-France/AI-IT-Governance-and-Compliance-Intern_JR101613-1) | 3d |
+| **Viridien** | AI IT Governance and Compliance Intern | Paris | [Apply](https://cgg.wd103.myworkdayjobs.com/en-US/viridiengraduate/job/Massy-France/AI-IT-Governance-and-Compliance-Intern_JR101613) | 3d |
+| **NVIDIA** | Software Engineer Intern - AI Agent Platform - Summer 2027 | Ho Chi Minh City | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453) | 3d |
+| **NVIDIA** | AI Engineering Intern - Speech Recognition | Ho Chi Minh City | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1) | 3d |
+| **Motorola Solutions** | Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27 | London | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/London-UK/Cybersecurity---AI-Analyst-Intern-----Intern-Placement-12-Months---Summer-27_R70593) | 3d |
+| **GlobalFoundries** | Intern - AI Runtime Software | Amsterdam | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008) | 3d |
+| **TikTok** | AI Data Operations Business Analyst - Project Intern - TikTok AI Data Service and Operations - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7717924456813086981) | 4d |
+| **TikTok** | AI Reinforcement Training Spanish Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7717694178517436677) | 5d |
+| **SAS** | Technical Intern- AI & Industrial Analytics Engineering - CareerStart Internship Program | New Delhi | [Apply](https://global-sas.icims.com/jobs/43481/technical-intern--ai-%26-industrial-analytics-engineering-%7c-careerstart-internship-program--%c2%a0/job) | 5d |
+| **SAS** | CareerStart@SAS 2027 - Agentic AI and Pattern recognition intern | Riyadh | [Apply](https://global-sas.icims.com/jobs/43396/careerstart%40sas-2027---agentic-ai-and-pattern-recognition-intern/job) | 5d |
+| **SAS** | CareerStart@SAS 2027 -AI and Analytics System Engineer Public-intern | Frankfurt, Berlin | [Apply](https://global-sas.icims.com/jobs/47720/careerstart%40sas-2027--ai-and-analytics--system-engineer-public-intern/job) | 5d |
+| **NVIDIA** | Deep Learning Algorithm Engineering Intern - 2027 | Warsaw | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1) | 5d |
+| **NVIDIA** | Deep Learning Performance Intern - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Deep-Learning-Performance-Intern---2027_JR2026743) | 5d |
+| **Micron Technology** | Intern - NAND Product Engineering - Probe AI/ML | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401) | 5d |
+| **Intel** | AI intern | Shenzhen | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Shenzhen/AI-intern_JR0289828) | 5d |
+| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Madrid | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56889) | 5d |
+| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Madrid | [Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56890) | 5d |
+| **Vanderlande** | Internship: Building the Future of Work with Low-Code AI Skills for Vanderlande | Amsterdam | [Apply](https://vanderlande.wd3.myworkdayjobs.com/en-US/careers/job/Veghel-Netherlands/Build-the-future-of-work--Create-reusable-AI-skills-for-Vanderlande_JR38184) | 6d |
+| **Sanofi** | internship 6 months data science and AI content | Paris | [Apply](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Lyon/internship-6-months-data-science-and-AI-content_R2881600) | 6d |
+| **Reonic** | Intern Solutions Engineer - DACH - AI x Greentech - m/f/d | Berlin | [Apply](https://jobs.ashbyhq.com/reonic/dbd7c323-b413-456c-bcf6-e4ff648686a1) | 6d |
+| **Plaud** | Applied AI Engineer Intern SG | Singapore | [Apply](https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e) | 6d |
+| **NVIDIA** | Arch Intern - AI Video Enhancement - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025) | 6d |
+| **NVIDIA** | ASIC Intern - AI Design Agents - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026) | 6d |
+| **Micron Technology** | Intern- Data Scientist | Singapore | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293) | 6d |
+| **Barclays** | 2027 Customer and Digital - Data Science Summer Internship Programme Glasgow | London | [Apply](https://barclays.wd3.myworkdayjobs.com/en-US/external_career_site_barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291) | 6d |
+| **Akur8** | AI Engineer Internship | Paris | [Apply](https://jobs.ashbyhq.com/akur8/ce70226d-7e64-4f9b-bda6-509f5db7b7ba) | 6d |
+| **Virbac** | Stage Développeur IA / AI Developer Intern - GCP & Vibecoding - H/F | Paris | [Apply](https://virbac.wd103.myworkdayjobs.com/en-US/career/job/Carros-France/Stage-Dveloppeur-IA---AI-Developer-Intern--GCP---Vibecoding---H-F-_R5095-1) | 7d |
+| **Roche** | Machine Learning & AI Intern - Drug Discovery - Basel - 6 months | Zurich | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Machine-Learning---AI-Intern---Drug-Discovery--Basel--6-months-_202612-131127) | 7d |
+| **Philips** | Internship: AI Agents for Systems Quality Engineering | Amsterdam | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/Internship--AI-Agents-for-Systems-Quality-Engineering_596228) | 7d |
+| **Philips** | Intern - AI Agent Development | Beijing | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Beijing/Intern---AI-Agent-Development_596737) | 7d |
+| **MSD** | Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services | Amsterdam | [Apply](https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/NLD---North-Brabant---Boxmeer/Intern--Bachelors-or-Master-Data-Science-Chemometrics--Biopharmaceutical-Engineering--Automation-Engineering---Biotechnology-Services_R430912-1) | 7d |
+| **Intel** | AI Software Engineer Intern | Shanghai | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837) | 7d |
+| **Apple** | Internship - Applied Machine Learning - Developer Publications Intelligence | London | [Apply](https://jobs.apple.com/en-us/details/200698078-2114) | 7d |
+| **American Express** | Data Science Intern | Singapore | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017298) | 7d |
+| **Lombard Odier** | AI Innovation Intern - Private Banking - 6 months | Madrid | [Apply](https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842) | 8d |
+| **Bybit** | Backend and AI Agent Development Intern | Hong Kong | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101) | 8d |
+| **Airbus** | intern - d/f/m AI-Driven Aerodynamic Simulations | Berlin | [Apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Manching/intern--d-f-m---AI-Driven-Aerodynamic-Simulations_JR10460263) | 8d |
+| **Woven by Toyota** | AI / ML Engineer - Digital Twin Platform - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8) | 10d |
+| **Thermo Fisher Scientific** | Intern Software Engineer - AI Escalation Support | Amsterdam | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038) | 10d |
+| **Thermo Fisher Scientific** | AI intern autonomous diagnostics | Amsterdam | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111) | 10d |
+| **Roche** | AI Patient Simulation Internship - 6 months as of March 2027 in Basel | Zurich | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/AI-Patient-Simulation-Internship--6-months-as-of-March-2027-in-Basel-_202611-130671) | 10d |
+| **Philips** | Internship: AI Tool Development - non-thesis | Amsterdam | [Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Eindhoven/Internship--AI-Tool-Development--non-thesis-_596207) | 10d |
+| **NVIDIA** | Applied Deep Learning Algorithm Intern - Autonomous Driving - 2027 | Beijing | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Beijing/Applied-Deep-Learning-Algorithm-Intern---Autonomous-Driving--2027_JR2030779-1) | 10d |
+| **Johnson & Johnson** | Summer Intern - AI/ML | Zurich | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Allschwil-Basel-Country-Switzerland/Summer-Intern---AI-ML_R-114729) | 10d |
+| **Johnson & Johnson** | Summer Intern - AI/ML | Brussels | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Beerse-Antwerp-Belgium/Summer-Intern---AI-ML_R-114728) | 10d |
+| **Johnson & Johnson** | Summer Intern - AI/ML | Amsterdam | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Leiden-South-Holland-Netherlands/Summer-Intern---AI-ML_R-114731) | 10d |
+| **Johnson & Johnson** | Summer Intern - AI/ML | Prague | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Prague-Czechia/Summer-Intern---AI-ML_R-114730) | 10d |
+| **Johnson & Johnson** | Summer Intern - AI/ML | London | [Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002) | 10d |
+| **Jar** | AI Video Editor Intern | Bengaluru | [Apply](https://changejar.applytojob.com/apply/as8bGIhrj7/AI-Video-Editor-Intern) | 10d |
+| **Hitachi** | Internship in AI-Assisted Power Systems Development - f/m/d | Zurich | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-AI-Assisted-Power-Systems-Development--f-m-d-_R0152430) | 10d |
+| **Hitachi** | Internship in AI-Assisted Power Module Development - f/m/d | Zurich | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-AI-Assisted-Power-Module-Development--f-m-d-_R0153847) | 10d |
+| **Enza Zaden** | Intern Data Science France | Paris | [Apply](https://enzazaden.wd103.myworkdayjobs.com/en-US/enza-careers/job/Allonnes-France/Intern-Data-Science-France_JR106032) | 10d |
+| **Ekimetrics** | 2027 Summer Internship July to Dec - 6 Months - Data Science & Marketing Effectiveness - London | London | [Apply](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b) | 10d |
+| **Aumovio** | Resilient AI Engineering Intern - IDA:00055 | Singapore | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000165158959-resilient-ai-engineering-intern-ida-00055-?oga=true) | 10d |
+| **Accenture** | Data & AI Internship Program - She/He/They | Warsaw | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Data---AI-Internship-Program--She-He-They-_R00377934) | 10d |
+| **TikTok** | Data Science Project Intern - TikTok LIVE - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7701293147020052741) | 11d |
+| **Rakuna** | AI Transformation & Operations Coordinator - Hanoi-Full time Internship & Full-time | Hanoi, Ho Chi Minh City | [Apply](https://jobs.smartrecruiters.com/RAKUNA1/744000164950499-ai-transformation-operations-coordinator-hanoi-full-time-internship-full-time-?oga=true) | 11d |
+| **Proofpoint** | AI Research Intern | Hyderabad | [Apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075) | 11d |
+| **PayPal** | PaaS AI Infrastructure & Agents Intern | Beijing | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820) | 11d |
+| **Neolytix** | Business Process Intern - AI & Automation | Manila | [Apply](https://careers.neolytix.com/apply/gmT8ADD1ji/Business-Process-Intern-AI-Automation) | 11d |
+| **Motional** | Machine Learning Intern - Perception- End-to-end - synthetic data - VLMs | Singapore | [Apply](https://motional.com/open-positions/?gh_jid=8223062003#/8223062003) | 11d |
+| **GoTo** | Data Scientist Intern - KYC | Jakarta | [Apply](https://jobs.lever.co/GoToGroup/8724475c-9076-4d99-b31b-edb5f2401cab) | 11d |
+| **Aptura** | AI Operations Intern | London | [Apply](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) | 11d |
+| **Alfa Laval** | AI & Digital Transformation intern - Engineering & Market Support | Copenhagen | [Apply](https://alfalaval.wd3.myworkdayjobs.com/en-US/alfa_laval_jobs/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836) | 11d |
+| **Qube Cinema** | AI Video Creator Intern - Generative Media & Brand Storytelling | Chennai | [Apply](https://qubecinema.applytojob.com/apply/ayiYp5Wt3E/AI-Video-Creator-Intern-Generative-Media-Brand-Storytelling) | 12d |
+| **NVIDIA** | Developer Technology Intern - AI SoC Performance - 2027 | Berlin | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) | 12d |
+| **NVIDIA** | Research Scientist Intern - 2027 | Zurich | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742) | 12d |
+| **Kenvue** | Data Science Intern - Global Consumer Care | Manila | [Apply](https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue/job/Asia-Pacific-Philippines-Metro-Manila-Taguig/Data-Science-Intern---Global-Consumer-Care_2607050331W) | 12d |
+| **Celonis** | Intern AI & Management Consulting - Agentic Customer Journey | Madrid | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) | 12d |
+| **Woven by Toyota** | Junior ML Platform Engineer - AD - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986) | 14d |
+| **Woven by Toyota** | Applied Machine Learning Engineer - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1) | 14d |
+| **Woven by Toyota** | Machine Learning Engineer - Perception - Internship | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb) | 14d |
+| **Vocca** | AI Deployment Strategist - End-of-studies internship - 2K€/month | Paris | [Apply](https://jobs.ashbyhq.com/vocca/4811b26c-a3d6-47aa-88ff-82d18c81be46) | 14d |
+| **Sia** | Final year Internship - CIO - Data & AI Advisory | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000164587005-final-year-internship-cio-data-ai-advisory?oga=true) | 14d |
+| **Sia** | Final Year Internship - Consultant - CIO - Data & AI Advisory | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000164506070-final-year-internship-consultant-cio-data-ai-advisory?oga=true) | 14d |
+| **Sereact** | R&D Intern - Humanoid Robotics & Physical AI | Berlin | [Apply](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) | 14d |
+| **Rosenxt** | AI Engineer Intern - With Allowance | Ho Chi Minh City | [Apply](https://rosennxt.wd103.myworkdayjobs.com/en-US/rosenxt/job/Ho-Chi-Minh/AI-Engineer-Intern---With-Allowance_JR101268) | 14d |
+| **PwC** | Risk Services - Risk AI Services Off-Cycle Internship - Jul - Dec 27 | Singapore | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Singapore/Risk-Services---Risk-AI-Services-Off-Cycle-Internship--Jul---Dec-27-_777042WD) | 14d |
+| **Meta** | Research Scientist Intern - AI Core Machine Learning - MSc | Paris | [Apply](https://www.metacareers.com/jobs/2381366716034460) | 14d |
+| **Intact** | AI Developer - Internship/Co-op - Winter | Hong Kong | [Apply](https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Hong-Kong-Science-Park-HK/AI-Developer---Internship-Co-op--Winter-_R155388) | 14d |
+| **Intact** | Data Scientist - Internship/Co-op - Winter | Hong Kong | [Apply](https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Hong-Kong-Science-Park-HK/Data-Scientist---Internship-Co-op--Winter-_R155393) | 14d |
+| **Engelhart** | AI & Agentic Platform Intern - AI & software engineering sandwich placement year | London | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8429849) | 14d |
+| **ZEISS** | Internship Data Science - f/m/x | Berlin | [Apply](https://zeissgroup.wd3.myworkdayjobs.com/en-US/external/job/Oberkochen/Internship-Data-Science--f-m-x-_JR_1055629-2) | 15d |
+| **Microsoft** | AI for Science Internship - AI for biomolecular modelling and simulation | Berlin | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557106763) | 15d |
+| **LivaNova** | Intern Data Science | Milan | [Apply](https://livanova.wd5.myworkdayjobs.com/en-US/search/job/Milano-Italy/Intern-Data-Science_JR-15016) | 15d |
+| **CapitaLand** | Intern - Digital & Technology - Data & AI - Data Science - Off-cycle Jan - Jun 2027 | Singapore | [Apply](https://capitaland.wd3.myworkdayjobs.com/en-US/capitalandinvestmentcareers/job/Singapore-East-Singapore/Intern--Digital---Technology--Data---AI---Data-Science---Off-cycle-Jan---Jun-2027-_JR005158) | 15d |
+| **CapitaLand** | Intern - Data & AI - Data Engineering - Off-cycle Jan-Jun 2027 | Singapore | [Apply](https://capitaland.wd3.myworkdayjobs.com/en-US/capitalandinvestmentcareers/job/Singapore-East-Singapore/Intern--Data---AI--Data-Engineering---Off-cycle-Jan-Jun-2027-_JR005160) | 15d |
+| **Sia** | Final year internship - Marketing Data Scientist | Paris | [Apply](https://jobs.smartrecruiters.com/Sia/744000164039714-final-year-internship-marketing-data-scientist?oga=true) | 17d |
+| **Renault** | Internship Implementarea de idei AI - F/M | Bucharest | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Implementarea-de-idei-AI--F-M-_JOBREQ_50287096) | 17d |
+| **Renault** | Internship Implementarea de idei AI - F/M | Bucharest | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Implementarea-de-idei-AI--F-M-_JOBREQ_50288656) | 17d |
+| **Red Bull** | Internship AI Product | Vienna | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164026999-internship-ai-product?oga=true) | 17d |
+| **QIMA** | AI Engineer - Internship - F/M | Hong Kong | [Apply](https://jobs.smartrecruiters.com/QIMA/744000164004725-ai-engineer-internship-f-m-?oga=true) | 17d |
+| **QIMA** | AI Engineer - Internship | Manila | [Apply](https://jobs.smartrecruiters.com/QIMA/744000164005739-ai-engineer-internship?oga=true) | 17d |
+| **Microsoft** | Cambridge Research Intern - Distributed AI systems for agentic workflows | London, Cambridge | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557106762) | 17d |
+| **Honeywell** | Intern Masters AI - m/f/d | Dublin | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161885) | 17d |
+| **Honeywell** | Intern Masters AI - m/f/d | Dublin | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161888) | 17d |
+| **Honeywell** | Intern Masters AI - m/f/d | Dublin | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161886) | 17d |
+| **Dell** | Data Science Undergraduate Intern | Singapore | [Apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D11255) | 17d |
+| **Celonis** | Intern Demo Experience & Applied AI | Madrid | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) | 17d |
+| **ASML** | Finance - Information Management internship: process improvement and AI | Amsterdam | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Veldhoven-Netherlands/Finance---Information-Management-internship--process-improvement-and-AI_J-00356793) | 17d |
+| **Qualcomm** | FY27 Intern - AI Solutions Engineer - 3 months - Riyadh | Riyadh | [Apply](https://careers.qualcomm.com/careers/job/446722155833) | 18d |
+| **Qualcomm** | FY27 Intern - Multimedia R&D Intern - Video & AI - 6 months - Stockholm - Bromma - Sweden | Stockholm | [Apply](https://careers.qualcomm.com/careers/job/446722110729) | 18d |
+| **Microsoft** | Research Intern - Machine Learning for Biology and Healthcare | London, Cambridge | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075448) | 18d |
+| **Microsoft** | Data Science - PhD Internship Opportunities | Zurich | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557072640) | 18d |
+| **Apple** | Apple Applied AI & Software Engineering Intern - Finance GBS - Shanghai | Shanghai | [Apply](https://jobs.apple.com/en-us/details/200691508-3715) | 18d |
+| **Zynga** | AI Artist Intern - UI - Socialpoint | Barcelona, Madrid | [Apply](https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004) | 19d |
+| **World Resources Institute** | Geospatial Data Scientist Intern - Urban Heat | Amsterdam | [Apply](https://wri.wd501.myworkdayjobs.com/en-US/wri/job/The-Hague-The-Netherlands/Geospatial-Data-Scientist-Intern---Urban-Heat_2026-JR100601) | 19d |
+| **TikTok** | AI Reinforcement Training Mandarin Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7712095516906670341) | 19d |
+| **TikTok** | AI Reinforcement Training Finnish Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7712097473955957045) | 19d |
+| **TikTok** | AI Reinforcement Training - Dutch Speaking Project Intern - TikTok Platform Responsibility - 2027 Start | Dublin | [Apply](https://lifeattiktok.com/search/7712097759408916741) | 19d |
+| **Thermo Fisher Scientific** | Intern - Computational / Data Scientist for Transmission Electron Microscopy - Materials Science | Amsterdam | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080) | 19d |
+| **NXP Semiconductors** | Software - Electrical - Industrial or Computer Engineering AI Internship | Amsterdam | [Apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Eindhoven/Software--Electrical--Industrial-or-Computer-Engineering-AI-Internship_R-10067974) | 19d |
+| **Mistral AI** | AI Scientist - Physics Models - Internship - Masters or Phd | Paris | [Apply](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2) | 19d |
+| **Mistral AI** | AI Scientist - Agentic Engineering - AI4Engineering - Internship - Masters or PhD | Paris | [Apply](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) | 19d |
+| **Meta** | Software Engineer Intern - Machine Learning - PhD | Singapore | [Apply](https://www.metacareers.com/jobs/992384923485156) | 19d |
+| **Lio** | AI Implementation Associate - Internship - all genders | Munich, Berlin | [Apply](https://jobs.ashbyhq.com/lio/54c3ae5d-de24-421e-ab5e-5f690993f491) | 19d |
+| **KLA** | Electrical AI Robotic Engineer - Internship | Singapore | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Singapore-Singapore/Electrical-AI-Robotic-Engineer--Internship-_2643499) | 19d |
+| **KLA** | AI/ML Engineer - Internship | Singapore | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698) | 19d |
+| **IMC Trading** | Deep Learning Research Intern - 2027 - Sydney | Sydney | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101) | 19d |
+| **Hitachi** | AI-Driven Full Stack Intern | Ho Chi Minh City | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148653) | 19d |
+| **Clarios** | Intern - m/w/d in AI & Digital Transformation | Berlin | [Apply](https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers/job/Germany-Hannover/Intern--m-w-d--in-AI---Digital-Transformation_WD51132) | 19d |
+| **Apple** | Software Engineering Intern - AI Tools for Hardware Engineering PM | Shanghai | [Apply](https://jobs.apple.com/en-us/details/200695874-3715) | 19d |
+| **Visa** | Data Science Intern | Dubai | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_talent_portal/job/AE---Dubai-United-Arab-Emirates/Data-Science-Intern_REF086789W) | 21d |
+| **TikTok** | Product Operations & AI Enablement Intern - 2027 Start - BS/MS - Project Intern - Global Monetization Product and Technology - 2027 Start | London | [Apply](https://lifeattiktok.com/search/7711336522423716101) | 21d |
+| **Prior Labs** | Research Scientist Intern - PhD - Cohort '27 | Berlin | [Apply](https://jobs.ashbyhq.com/prior-labs/4c1e34d6-b5b9-4b17-94a0-22dc838af20f) | 21d |
+| **NTT** | AI Engineer - Internship | Luxembourg | [Apply](https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Capellen-Luxembourg/AI-Engineer---Internship_R-152544-1) | 21d |
+| **Meta** | Research Scientist Intern - uLED Display Characterization - PhD | Dublin | [Apply](https://www.metacareers.com/jobs/1296888565955935) | 21d |
+| **MET Group** | AI & Automation Intern | Madrid | [Apply](https://jobs.smartrecruiters.com/METGroup/744000163424459-ai-automation-intern?oga=true) | 21d |
+| **GeoComply** | Machine Learning Engineer Intern | Ho Chi Minh City | [Apply](https://jobs.lever.co/geocomply-2/18d27a96-37c0-4905-b84a-72c24aa48458) | 21d |
+| **Euronext** | AI FinOps & Measurement intern | Paris | [Apply](https://hrhub.wd3.myworkdayjobs.com/en-US/euronext_career_page/job/Paris/AI-FinOps---Measurement-intern_R29566) | 21d |
+| **ABB** | Software Intern-Robot simulation & AI | Shanghai | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Shanghai-Shanghai-China/Software-Intern-Robot-simulation---AI_JR00053842) | 21d |
+| **ABB** | Software Intern-AI Agent | Shanghai | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Shanghai-Shanghai-China/Software-Intern-AI-Agent_JR00053832) | 21d |
+| **ABB** | R&D Intern-physical AI | Shanghai | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Shanghai-Shanghai-China/R-D-Intern-physical-AI_JR00053843) | 21d |
+| **Meta** | Research Scientist Intern - Photorealistic Telepresence - PhD | Zurich | [Apply](https://www.metacareers.com/jobs/1122232790428355) | 23d |
+| **Hitachi** | Generative AI Intern | Singapore | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Singapore-Central-Singapore-Singapore/Generative-AI-Intern_R0151693-1) | 23d |
+| **Damen Shiprepair Harlingen** | Internship: AI Adoption | Amsterdam | [Apply](https://damen.wd3.myworkdayjobs.com/en-US/damen_careers/job/Gorinchem/Internship--AI-Adoption_JR0019261) | 23d |
+| **Polpharma** | Intern - Young Talents program AI NextGen | Warsaw | [Apply](https://polpharma.wd3.myworkdayjobs.com/en-US/polpharma/job/Warszawa---Bobrowiecka/Intern--Young-Talents-program-AI-NextGen-_JR009943) | 25d |
+| **MSD** | Intern - HBO AI/Machine Learning or Bachelor ICT AI - QA Packaging | Amsterdam | [Apply](https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/NLD---North-Brabant---Boxmeer/Intern---HBO-AI-Machine-Learning-or-Bachelor-ICT-AI---QA-Packaging_R424672-1) | 25d |
+| **ING** | INTERNSHIP - Process Automation & AI Analyst | Luxembourg | [Apply](https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/Luxembourg-Sige-Lux-House/INTERNSHIP---Process-Automation---AI-Analyst_REQ-10125007) | 25d |
+| **TikTok** | Data R&D Full-Stack / AI Agent Project Intern - Data Product - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7709338932793919797) | 26d |
+| **Enpal** | Venture Development - AI Engineering - Internship | Berlin | [Apply](https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1) | 26d |
+| **Apple** | Software Engineering Intern - Full-Stack & AI Integration - Shanghai | Shanghai | [Apply](https://jobs.apple.com/en-us/details/200695373-3715) | 26d |
+| **Univers** | AI Business Consultant Intern | Singapore | [Apply](https://univers.breezy.hr/p/6299ce691d5b01-ai-business-consultant-intern) | 27d |
+| **Univers** | AI Forward Deployed Engineering - AI FDE Intern | Singapore | [Apply](https://univers.breezy.hr/p/14c6a4c5d8d501-ai-forward-deployed-engineering-ai-fde-intern) | 27d |
+| **Stella McCartney** | IT Infrastructure & AI Intern | Milan | [Apply](https://stellamccartney.wd3.myworkdayjobs.com/en-US/smcexternal/job/Via-Gibellini-Novara/IT-Infrastructure---AI-Intern_R3667) | 27d |
+| **Sanovio** | AI Engineering Intern | Munich, Berlin | [Apply](https://jobs.ashbyhq.com/sanovio/47a1c3a9-3329-48f9-9199-be9f164eded3) | 27d |
+| **Providence Equity** | AI Enablement Intern | London | [Apply](https://provequity.wd5.myworkdayjobs.com/en-US/pep_external_career_site/job/UK-London-72-Welbeck-Street/AI-Enablement-Intern_R541) | 27d |
+| **Imitation Machines** | Intern: Machine Learning - Imitation - RL and Robotics Research Engineer — 🔒 Filled · Accepting expressions of interest | Sydney | [Apply](https://app.dover.io/apply/job/8ed4d78e-5fef-402a-b6df-0580348c97e2/) | 27d |
+| **HP** | Data & AI Intern - Intelligent Operations | Madrid | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1) | 27d |
+| **HP** | Data & AI Intern - Intelligent Operations | Madrid | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519) | 27d |
+| **GravityxAI** | AI Intern | Bengaluru | [Apply](https://app.dover.io/apply/job/16e58ae6-e7ae-44e2-b1ca-89deef87e1da/) | 27d |
+| **UMA** | Research Scientist / Engineer Intern | Paris | [Apply](https://app.dover.io/apply/job/81b8f209-7e15-4c97-bfa7-b8b3af15e547/) | 28d |
+| **NVIDIA** | PhD Research Intern - AI for Climate and Weather Simulation - 2027 | London | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/UK-Remote/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2030004) | 28d |
+| **Meta** | Research Scientist Intern - LLM-Native Recommendation Systems - PhD | Singapore | [Apply](https://www.metacareers.com/jobs/1157475613903880) | 28d |
+| **Logitech** | Data Science Intern - 12-months contract | Dublin | [Apply](https://logitech.wd5.myworkdayjobs.com/en-US/logitech/job/Cork-Ireland/Data-Science-Intern_148685) | 28d |
+| **Criteo** | Machine Learning Engineer Intern | Paris | [Apply](https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Machine-Learning-Engineer-Intern_r14933) | 28d |
+| **Avanade** | Front-end Developer Intern - Sitecore & AI Academy | Milan | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Assago-Via-del-Mulino-11a/Front-end-Developer-Intern---Sitecore---AI-Academy_R00371685-1) | 28d |
+| **Adobe** | 2027 Intern - Research Scientist | London | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345) | 28d |
 | **Publicis Groupe** | Account Servicing Intern - AI - Digital Strategy and Search | Kuala Lumpur | [Apply](https://careers-publicisgroupe.icims.com/jobs/173488/job) | 1mo |
 | **Meta** | Research Scientist Intern - Video Recommendations - PhD | Singapore | [Apply](https://www.metacareers.com/jobs/29034450339514945) | 1mo |
 | **Lombard Odier** | Internship - AI and Innovation in ServiceNow Analyst | Geneva, Zurich | [Apply](https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Geneva/Internship---AI-and-Innovation-in-ServiceNow-Analyst_R0007779) | 1mo |
@@ -699,7 +697,6 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **Amazon** | 2027 Software Dev Engineer Intern - Machine Learning - UK | London | [Apply](https://www.amazon.jobs/jobs/10588762/apply) | 1mo |
 | **NVIDIA** | Software Engineering Intern - AI Automation Infra - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--AI-Automation-Infra---2027_JR2028205) | 1mo |
 | **Meta** | Research Intern - Neuro-AI - Brain & AI Team - PhD | Paris | [Apply](https://www.metacareers.com/jobs/1463189352436520) | 1mo |
-| **Meta** | Research Scientist Intern - Content Seal - FAIR | Paris | [Apply](https://www.metacareers.com/jobs/1775227420261809) | 1mo |
 | **Meta** | Research Scientist Intern - Omnilingual - FAIR | Paris | [Apply](https://www.metacareers.com/jobs/1464655882214150) | 1mo |
 | **NVIDIA** | AI Agent Engineer Intern - AI Enablement Process - 2027 | Beijing | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Beijing/AI-Agent-Engineer-Intern--AI-Enablement-Process---2027_JR2025834-1) | 1mo |
 | **Meta** | Research Scientist Intern - Muse RL and Agents Team - MSc | Paris | [Apply](https://www.metacareers.com/jobs/1647286810370437) | 1mo |
@@ -722,10 +719,9 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **NVIDIA** | AI Developer Intern — Interconnect Hardware Frontend - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/AI-Developer-Intern---Interconnect-Hardware-Frontend--2027_JR2027468) | 1mo |
 | **Marvel Fusion** | Internship - AI Venture Development - f/m/x | Munich, Berlin | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) | 1mo |
 | **Back Market** | AI Quality & Evaluation Intern | Paris | [Apply](https://jobs.ashbyhq.com/backmarket/ae0b69b8-4051-4a31-a11f-f624be54b4e8) | 1mo |
-| **Meta** | Research Scientist Intern - Muse RL and Agents Team - PhD | Paris | [Apply](https://www.metacareers.com/jobs/1050177734644029) | 1mo |
-| **DBS Bank** | 2027 DBS Internship - Technology and AI & Data Science | Singapore | [Apply](https://dbs.wd3.myworkdayjobs.com/en-US/dbs_careers/job/Singapore---Central/XMLNAME-2027-DBS-Internship--Technology-and-AI---Data-Science-_WD89681) | 1mo |
+| **Meta** | Research Scientist Intern - Muse RL and Agents Team - PhD | Paris | [Apply](https://www.metacareers.com/jobs/1050177734644029) | 2mo |
+| **DBS Bank** | 2027 DBS Internship - Technology and AI & Data Science | Singapore | [Apply](https://dbs.wd3.myworkdayjobs.com/en-US/dbs_careers/job/Singapore---Central/XMLNAME-2027-DBS-Internship--Technology-and-AI---Data-Science-_WD89681) | 2mo |
 | **TTP** | Summer Internship - Cyber / AI Consultant - 2027 | London | [Apply](https://jobs.smartrecruiters.com/TTP1/744000153148930-summer-internship-cyber-ai-consultant-2027?oga=true) | 2mo |
-| **Richemont** | Data and AI Intern | Zurich | [Apply](https://richemont.wd3.myworkdayjobs.com/en-US/richemont/job/PLAN-LES-OUATES/Data-and-AI-Intern_JR134288) | 2mo |
 | **NVIDIA** | Software Engineering Intern - AI CI/CD Infrastructure - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--AI-CI-CD-Infrastructure---2027_JR2026869) | 2mo |
 | **NVIDIA** | Applied Deep Learning Algorithm Intern - Autonomous Driving - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Applied-Deep-Learning-Algorithm-Intern--Autonomous-Driving---2027_JR2027181) | 2mo |
 | **NVIDIA** | MLOps Physical AI Data Intern - 2027 | Shanghai | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/MLOps-Physical-AI-Data-Intern---2027_JR2026544) | 2mo |
@@ -751,7 +747,7 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **Microsoft** | Copilot & AI Solution Engineer Intern | Brussels | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556998782) | 2mo |
 | **Artefact** | Data Scientist Intern - Paris | Paris | [Apply](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8785636002) | 2mo |
 | **TikTok** | AI Model and Agent Operation Project Intern - Business Integrity - 2027 Start | Singapore | [Apply](https://lifeattiktok.com/search/7685635965980821813) | 2mo |
-| **Ekimetrics** | 2027 Internship - 6 Months - Data Science & Marketing Effectiveness - London | London | [Apply](https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548) | 2mo |
+| **Ekimetrics** | 2027 Internship - 6 Months - Data Science & Marketing Effectiveness - London | London | [Apply](https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548) | 3mo |
 | **Light** | AI Engineering Intern | London | [Apply](https://jobs.ashbyhq.com/light-inc/9079d1ba-a35a-4e4b-9b07-820e85d921b9) | 3mo |
 | **Hitachi** | R&D Intern on Material - Power Electronics - Power System and Data Science | Beijing | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Beijing-China/R-D-Intern-on-Material--Power-Electronics--Power-System-and-Data-Science_R0144731) | 3mo |
 | **EPOS** | AI Product Intern | Kuala Lumpur | [Apply](https://apply.workable.com/epos/j/A2065A3F93/) | 3mo |
@@ -765,18 +761,16 @@ A community-maintained, auto-aggregated list of **student internships across EME
 | **Google** | Data Science PhD Intern - 2027 | London | [Apply](https://www.google.com/about/careers/applications/jobs/results/73321728058499782) | 3mo |
 | **Google** | Part-Time Research Scientist PhD Intern - 2027 | Tel Aviv | [Apply](https://www.google.com/about/careers/applications/jobs/results/88486192428786374) | 3mo |
 | **Google** | Research Scientist PhD Intern - 2027 | Zurich | [Apply](https://www.google.com/about/careers/applications/jobs/results/111285665542349510) | 3mo |
-| **Marshall Wace** | AI Placement - 2027 (Imperial 6 month placement, April - September 2027) | London | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8620541002) | 4mo |
 
 ## 🔧 Hardware Engineering
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | --- | --- |
-| **Lattice Semiconductor** | FPGA System Solution Algorithm Intern - Display | Shanghai | [Apply](https://latticesemi.wd5.myworkdayjobs.com/en-US/latticesemiconductorscareers/job/Shanghai-China/FPGA-System-Solution-Algorithm-Intern--Display-_R-103843-1) | 🆕 |
-| **Honeywell** | Intern Bachelors Embedded Engineer - m/f/d | London | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159023) | 7d |
-| **Analog Devices** | RF & Embedded Software Intern | Munich, Berlin | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086) | 14d |
-| **Texas Instruments** | DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern | Tel Aviv | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014498) | 16d |
-| **Texas Instruments** | Software Engineering Intern - Embedded Software | Oslo | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014491) | 16d |
-| **Western Digital** | Internship - Software Development - Embedded | Kuala Lumpur | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000161997959-internship-software-development-embedded-?oga=true) | 27d |
+| **Lattice Semiconductor** | FPGA System Solution Algorithm Intern - Display | Shanghai | [Apply](https://latticesemi.wd5.myworkdayjobs.com/en-US/latticesemiconductorscareers/job/Shanghai-China/FPGA-System-Solution-Algorithm-Intern--Display-_R-103843-1) | 1d |
+| **Analog Devices** | RF & Embedded Software Intern | Munich, Berlin | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086) | 15d |
+| **Texas Instruments** | DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern | Tel Aviv | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014498) | 17d |
+| **Texas Instruments** | Software Engineering Intern - Embedded Software | Oslo | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014491) | 17d |
+| **Western Digital** | Internship - Software Development - Embedded | Kuala Lumpur | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000161997959-internship-software-development-embedded-?oga=true) | 28d |
 | **Airbus** | Internship - d/f/m Embedded Software Engineering for Weapon Systems | Berlin | [Apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Donauwrth/Internship--d-f-m--Embedded-Software-Engineering-for-Weapon-Systems_JR10442671-2) | 1mo |
 | **Thales** | Embedded Software Intern | Bengaluru | [Apply](https://thales.wd3.myworkdayjobs.com/en-US/careers/job/Bangalore/Embedded-Software-Intern_R0347902) | 1mo |
 | **Amazon** | Cloud Hardware Dev Engineer Intern | Taipei | [Apply](https://www.amazon.jobs/jobs/10598506/apply) | 1mo |
